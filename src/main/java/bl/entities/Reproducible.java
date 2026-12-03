@@ -1,4 +1,5 @@
-package model;
+package bl.entities;
+
 
 public interface Reproducible {
 

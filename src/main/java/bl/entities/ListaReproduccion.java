@@ -1,4 +1,5 @@
-package model;
+package bl.entities;
+
 
 import java.time.LocalDate;
 import java.util.ArrayList;

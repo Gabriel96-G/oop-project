@@ -1,4 +1,5 @@
-package model;
+package bl.entities;
+
 
 import java.time.LocalDate;
 import java.math.BigDecimal;
@@ -251,5 +252,29 @@ public class Usuario extends Cuenta {
             throw new IllegalStateException("La lista no pertenece a este usuario");
         }
         lista.quitarCancion(cancion);
+    }
+    private Usuario(int id, String correo, String usuario, String hash, String nombre,
+            LocalDate nacimiento, String nacionalidad, String cedula, String avatar, BigDecimal saldo) {
+        super(id, correo, usuario, hash);
+        this.nombreCompleto = nombre;
+        this.fechaNacimiento = nacimiento;
+        this.nacionalidad = nacionalidad;
+        this.cedula = cedula;
+        this.avatar = avatar;
+        setSaldo(saldo);
+    }
+
+    public static Usuario desdePersistencia(int id, String correo, String usuario, String hash,
+            String nombre, LocalDate nacimiento, String nacionalidad, String cedula,
+            String avatar, BigDecimal saldo) {
+        return new Usuario(id, correo, usuario, hash, nombre, nacimiento, nacionalidad, cedula, avatar, saldo);
+    }
+
+    public void cargarCompras(List<Cancion> compras) {
+        cancionesCompradas = new ArrayList<>(compras);
+    }
+    public void confirmarCompra(Cancion cancion, BigDecimal saldoConfirmado) {
+        if (!tieneCancion(cancion)) cancionesCompradas.add(cancion);
+        setSaldo(saldoConfirmado);
     }
 }

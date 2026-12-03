@@ -1,4 +1,7 @@
-package model;
+package ui;
+
+import bl.entities.*;
+import bl.logic.Aplicacion;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
@@ -103,13 +106,13 @@ public class Pruebas {
 
         // Mostrar las listas
         System.out.println("===== USUARIOS =====");
-        aplicacion.mostrarUsuarios();
+        aplicacion.getUsuarios().forEach(System.out::println);
 
         System.out.println("\n===== ADMINISTRADORES =====");
-        aplicacion.mostrarAdministradores();
+        aplicacion.getAdministradores().forEach(System.out::println);
 
         System.out.println("\n===== CANCIONES =====");
-        aplicacion.mostrarCanciones();
+        aplicacion.getCanciones().forEach(System.out::println);
 
         // PRUEBA 2: Calificar una canción
         System.out.println("\n===== PRUEBA DE CALIFICACIÓN =====");

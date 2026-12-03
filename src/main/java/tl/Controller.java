@@ -1,0 +1,117 @@
+package tl;
+
+import bl.entities.*;
+import bl.logic.*;
+import bl.exceptions.PersistenciaException;
+import dl.daos.*;
+import java.math.BigDecimal;
+import java.sql.SQLException;
+
+public class Controller {
+    private final Aplicacion aplicacion;
+    private final GestorCuenta cuentas;
+    private final GestorCompra compras;
+
+    public Controller(Aplicacion aplicacion) {
+        this.aplicacion = aplicacion;
+        this.cuentas = new GestorCuenta(new CuentaDAO());
+        this.compras = new GestorCompra(new CompraDAO());
+    }
+
+    public Aplicacion getAplicacion() { return aplicacion; }
+
+    public void cargarCuentas() {
+        try {
+            aplicacion.getUsuarios().clear();
+            aplicacion.getAdministradores().clear();
+            for (Cuenta cuenta : cuentas.listar()) {
+                if (cuenta instanceof Usuario) aplicacion.registrarUsuario((Usuario) cuenta);
+                else aplicacion.registrarAdministrador((Administrador) cuenta);
+            }
+        } catch (SQLException e) { throw error(e); }
+    }
+
+    public void cargarCatalogo() {
+        try {
+            aplicacion.setCanciones(compras.listarCatalogo());
+            for (Usuario usuario : aplicacion.getUsuarios()) {
+                compras.cargarCompras(usuario);
+                vincularCompras(usuario);
+            }
+        }
+        catch (SQLException e) { throw error(e); }
+    }
+
+    public Cuenta iniciarSesion(String nombre, String clave) {
+        try {
+            Cuenta cuenta = cuentas.iniciarSesion(nombre, clave);
+            if (cuenta instanceof Usuario) {
+                Usuario recuperado = (Usuario) cuenta;
+                compras.cargarCompras(recuperado);
+                vincularCompras(recuperado);
+                for (Usuario existente : aplicacion.getUsuarios()) {
+                    if (existente.getId() == recuperado.getId()) {
+                        existente.setSaldo(recuperado.getSaldo());
+                        existente.actualizarHash(recuperado.getContrasenia());
+                        existente.cargarCompras(recuperado.getCancionesCompradas());
+                        return existente;
+                    }
+                }
+                aplicacion.registrarUsuario(recuperado);
+            }
+            return cuenta;
+        } catch (SQLException e) { throw error(e); }
+    }
+
+    public void registrarUsuario(Usuario usuario) {
+        try { cuentas.registrarUsuario(usuario); aplicacion.registrarUsuario(usuario); }
+        catch (SQLException e) { throw error(e); }
+    }
+
+    public void registrarAdministrador(Administrador administrador) {
+        try { cuentas.registrarAdministrador(administrador); aplicacion.registrarAdministrador(administrador); }
+        catch (SQLException e) { throw error(e); }
+    }
+
+    public boolean existeAdministrador() {
+        try { return cuentas.existeAdministrador(); }
+        catch (SQLException e) { throw error(e); }
+    }
+
+    public void comprarCancion(Usuario usuario, int id) {
+        try { compras.comprarCancion(usuario, id); vincularCompras(usuario); }
+        catch (SQLException e) { throw error(e); }
+    }
+
+    public String recargarSaldo(Usuario usuario, BigDecimal monto) {
+        try { compras.recargarSaldo(usuario, monto); return "Recarga guardada correctamente"; }
+        catch (SQLException e) { throw error(e); }
+    }
+
+    public void cambiarContrasenia(Cuenta cuenta, String actual, String nueva, String confirmacion) {
+        try { cuentas.cambiarContrasenia(cuenta, actual, nueva, confirmacion); }
+        catch (SQLException e) { throw error(e); }
+    }
+
+    private void vincularCompras(Usuario usuario) {
+        java.util.List<Cancion> vinculadas = new java.util.ArrayList<>();
+        for (Cancion comprada : usuario.getCancionesCompradas()) {
+            Cancion referencia = comprada;
+            for (Cancion catalogada : aplicacion.getCanciones()) {
+                if (catalogada.getId() == comprada.getId()) {
+                    referencia = catalogada;
+                    break;
+                }
+            }
+            vinculadas.add(referencia);
+        }
+        usuario.cargarCompras(vinculadas);
+    }
+
+    private PersistenciaException error(SQLException e) {
+        if (e.getSQLState() != null && e.getSQLState().startsWith("23")) {
+            return new PersistenciaException("Registro duplicado o relacion invalida. Revise los datos", e);
+        }
+        return new PersistenciaException("No se pudo completar la operacion en MySQL. Revise la configuracion y las tablas", e);
+    }
+}

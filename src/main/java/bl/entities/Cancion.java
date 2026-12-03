@@ -1,4 +1,5 @@
-package model;
+package bl.entities;
+
 
 import java.math.BigDecimal;
 import java.time.LocalDate;
@@ -16,7 +17,6 @@ public class Cancion implements Reproducible{
     private double calificacion;
     private int cantidadCalificaciones;
     private BigDecimal precio;
-    private static int contador = 1; // compartido para las canciones - static = pertenece a la clase, se comparte.
     private int id; // propio de cada canción
 
     // Métodos
@@ -32,8 +32,6 @@ public class Cancion implements Reproducible{
         this.calificacion = 0.0; // no es un parametro que se recibe pero si una asignación. - Sin calificación porque es un objeto recién creado.
         this.cantidadCalificaciones = 0;  // no es un parametro que se recibe pero si una asignación. - Misma situación.
         setPrecio(precio);
-        this.id = contador;
-        contador++; // usa el contador para dar un id único y luego lo sube.
     }
 
     // Getters - Devuelve información
@@ -157,8 +155,22 @@ public class Cancion implements Reproducible{
     }
 
     // equals ()
-    public boolean equals(Cancion cancion){
-        return getNombre().equals(cancion.getNombre()) && getArtista().equals(cancion.getArtista());
+    @Override
+    public boolean equals(Object objeto) {
+        if (this == objeto) return true;
+        if (!(objeto instanceof Cancion)) return false;
+        Cancion otra = (Cancion) objeto;
+        return id > 0 && id == otra.id;
+    }
+
+    @Override
+    public int hashCode() {
+        return id > 0 ? Integer.hashCode(id) : System.identityHashCode(this);
+    }
+
+    public void asignarId(int id) {
+        if (this.id != 0 || id <= 0) throw new IllegalStateException("ID de cancion invalido");
+        this.id = id;
     }
 
     // Método calificar

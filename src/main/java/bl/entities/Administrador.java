@@ -1,4 +1,5 @@
-package model;
+package bl.entities;
+
 
 public class Administrador extends Cuenta {
     // CONSTRUCTOR
@@ -18,5 +19,12 @@ public class Administrador extends Cuenta {
     public String toString() {
         return "Administrador:\nCorreo: " + getCorreoElectronico()
                 + "\nNombre de usuario: " + getNombreUsuario();
+    }
+    private Administrador(int id, String correo, String usuario, String hash) {
+        super(id, correo, usuario, hash);
+    }
+
+    public static Administrador desdePersistencia(int id, String correo, String usuario, String hash) {
+        return new Administrador(id, correo, usuario, hash);
     }
 }

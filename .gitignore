@@ -15,3 +15,5 @@ Thumbs.db
 # Draw.io backup files
 *.drawio.bkp
 ~$*.drawio*
+
+/DB.properties

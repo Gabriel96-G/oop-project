@@ -1,7 +1,9 @@
 
-package servicio;
+package ui;
 
-import model.Cancion;
+import bl.logic.ReproductorConsola;
+
+import bl.entities.Cancion;
 
 import java.math.BigDecimal;
 import java.time.LocalDate;

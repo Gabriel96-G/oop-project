@@ -1,6 +1,9 @@
-package model;
+package bl.entities;
+
+import utils.SeguridadContrasenia;
 
 public abstract class Cuenta {
+    private int id;
     // ATRIBUTOS
     private String correoElectronico;
     private String nombreUsuario;
@@ -39,7 +42,8 @@ public abstract class Cuenta {
     }
 
     public boolean autenticar(String usuario, String clave) {
-        return nombreUsuario.equals(usuario) && contrasenia.equals(clave);
+        return nombreUsuario.equalsIgnoreCase(usuario == null ? "" : usuario)
+                && SeguridadContrasenia.verificar(clave, contrasenia);
     }
 
     public abstract String getRol();
@@ -70,22 +74,45 @@ public abstract class Cuenta {
 
     public void setContrasenia(String contrasenia) {
         validarContrasenia(contrasenia, contrasenia);
-        this.contrasenia = contrasenia;
+        this.contrasenia = SeguridadContrasenia.generarHash(contrasenia);
     }
 
     // MÉTODOS
-    public String cambiarContrasenia(String contraseniaActual, String nuevaContrasenia, String confirmacion) {
-        if (contraseniaActual == null || nuevaContrasenia == null || confirmacion == null) {
-            throw new IllegalArgumentException("Debe completar todos los campos");
+    public String prepararCambioContrasenia(String actual, String nueva, String confirmacion) {
+        if (!SeguridadContrasenia.verificar(actual, contrasenia)) {
+            throw new IllegalArgumentException("La contrasena actual es incorrecta");
         }
-        if (!contraseniaActual.equals(this.contrasenia)) {
-            throw new IllegalArgumentException("La contraseña actual es incorrecta");
+        validarContrasenia(nueva, confirmacion);
+        if (SeguridadContrasenia.verificar(nueva, contrasenia)) {
+            throw new IllegalArgumentException("La nueva contrasena debe ser diferente");
         }
-        validarContrasenia(nuevaContrasenia, confirmacion);
-        if (nuevaContrasenia.equals(this.contrasenia)) {
-            throw new IllegalArgumentException("La contraseña tiene que ser diferente");
+        return SeguridadContrasenia.generarHash(nueva);
+    }
+
+    public String cambiarContrasenia(String actual, String nueva, String confirmacion) {
+        contrasenia = prepararCambioContrasenia(actual, nueva, confirmacion);
+        return "La contrasena se cambio correctamente";
+    }
+
+    protected Cuenta(int id, String correo, String usuario, String hash) {
+        if (id <= 0 || hash == null || !hash.startsWith("pbkdf2$")) {
+            throw new IllegalArgumentException("Cuenta persistida invalida");
         }
-        this.contrasenia = nuevaContrasenia;
-        return "La contraseña se cambió correctamente";
+        this.id = id;
+        this.correoElectronico = correo;
+        this.nombreUsuario = usuario;
+        this.contrasenia = hash;
+    }
+
+    public int getId() { return id; }
+
+    public void asignarId(int id) {
+        if (this.id != 0 || id <= 0) throw new IllegalStateException("ID de cuenta invalido");
+        this.id = id;
+    }
+
+    public void actualizarHash(String hash) {
+        if (hash == null || !hash.startsWith("pbkdf2$")) throw new IllegalArgumentException("Hash invalido");
+        contrasenia = hash;
     }
 }

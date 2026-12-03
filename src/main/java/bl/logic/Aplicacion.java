@@ -1,4 +1,7 @@
-package model;
+package bl.logic;
+
+import bl.entities.*;
+import bl.logic.Aplicacion;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -145,38 +148,6 @@ public class Aplicacion {
         canciones.add(cancion);
     }
 
-    // MÉTODOS PARA MOSTRAR LAS LISTAS
-    public void mostrarUsuarios() {
-
-        System.out.println("USUARIOS REGISTRADOS");
-
-        for (int i = 0; i < usuarios.size(); i++) {
-            System.out.println(usuarios.get(i));
-            System.out.println();
-        }
-    }
-
-    public void mostrarAdministradores() {
-
-        System.out.println("ADMINISTRADORES REGISTRADOS");
-
-        for (int i = 0; i < administradores.size(); i++) {
-            System.out.println(administradores.get(i));
-            System.out.println();
-        }
-    }
-
-    public void mostrarCanciones() {
-
-        System.out.println("CANCIONES REGISTRADAS");
-
-        for (int i = 0; i < canciones.size(); i++) {
-            System.out.println(canciones.get(i));
-            System.out.println();
-        }
-    }
-
-    // MÉTODO TOP 3 DE CANCIONES MEJOR CALIFICADAS
     public List<Cancion> top3MejorCalificadas() {
         List<Cancion> pendientes = new ArrayList<>(canciones); // copia, para no tocar el catálogo
         List<Cancion> top = new ArrayList<>();

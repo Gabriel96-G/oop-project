@@ -1,12 +1,13 @@
-package vista;
+package ui;
 
-import model.Aplicacion;
-import model.Cuenta;
-import model.Usuario;
-import model.ListaReproduccion;
-import model.Cancion;
-import model.Administrador;
-import servicio.ReproductorConsola;
+import bl.logic.Aplicacion;
+import bl.entities.Cuenta;
+import bl.entities.Usuario;
+import bl.entities.ListaReproduccion;
+import bl.entities.Cancion;
+import bl.entities.Administrador;
+import bl.logic.ReproductorConsola;
+import tl.Controller;
 import java.util.Scanner;
 import java.math.BigDecimal;
 import java.time.LocalDate;
@@ -20,13 +21,15 @@ public class Menu {
 
     // REFERENCIA A LA APLICACIÓN
     private final Aplicacion aplicacion;
+    private final Controller controlador;
 
     // CUENTA QUE TIENE LA SESIÓN ACTIVA
     private Cuenta cuentaActual;
 
     // CONSTRUCTOR
-    public Menu(Aplicacion aplicacion) {
-        this.aplicacion = aplicacion;
+    public Menu(Controller controlador) {
+        this.controlador = controlador;
+        this.aplicacion = controlador.getAplicacion();
     }
 
     // MÉTODO PARA INICIAR SESIÓN
@@ -44,7 +47,7 @@ public class Menu {
         cuentaActual = null;
 
         try {
-            Cuenta cuenta = aplicacion.iniciarSesion(nombreUsuario, contrasenia);
+            Cuenta cuenta = controlador.iniciarSesion(nombreUsuario, contrasenia);
 
             // GUARDAR LA CUENTA AUTENTICADA
             cuentaActual = cuenta;
@@ -59,7 +62,7 @@ public class Menu {
         // ABRIR EL MENÚ SEGÚN EL TIPO DE CUENTA
         if (cuentaActual instanceof Usuario) {
             ejecutarMenuUsuario();
-        } else if (cuentaActual instanceof model.Administrador) {
+        } else if (cuentaActual instanceof bl.entities.Administrador) {
             ejecutarMenuAdministrador();
         }
     }
@@ -69,14 +72,14 @@ public class Menu {
     public void registrarAdministradorInicial() {
 
         // SI YA EXISTE UN ADMINISTRADOR, NO PERMITIR OTRO REGISTRO INICIAL
-        if (!aplicacion.getAdministradores().isEmpty()) {
+        if (controlador.existeAdministrador()) {
             return;
         }
 
         System.out.println("\n===== REGISTRO DEL ADMINISTRADOR INICIAL =====");
 
         // EL REGISTRO ES OBLIGATORIO HASTA CREAR UN ADMINISTRADOR VÁLIDO
-        while (aplicacion.getAdministradores().isEmpty()) {
+        while (!controlador.existeAdministrador()) {
 
             try {
                 System.out.print("Correo electrónico: ");
@@ -106,7 +109,7 @@ public class Menu {
                         confirmacion
                 );
 
-                aplicacion.registrarAdministrador(nuevoAdministrador);
+                controlador.registrarAdministrador(nuevoAdministrador);
 
                 System.out.println("Administrador registrado correctamente.");
                 System.out.println("Nombre de usuario: "
@@ -185,7 +188,7 @@ public class Menu {
                     avatar
             );
 
-            aplicacion.registrarUsuario(nuevoUsuario);
+            controlador.registrarUsuario(nuevoUsuario);
 
             System.out.println("Usuario registrado correctamente.");
             System.out.println("Nombre de usuario: "
@@ -221,6 +224,7 @@ public class Menu {
         System.out.println("14. Buscar mis listas de reproducción");
         System.out.println("15. Ver Top 3");
         System.out.println("16. Quitar canción de una lista");
+        System.out.println("99. Cambiar contrasena");
         System.out.println("0. Cerrar sesión");
 
 
@@ -246,7 +250,7 @@ public class Menu {
 
                 case "1":
                     System.out.println("\n===== CATÁLOGO DE CANCIONES =====");
-                    aplicacion.mostrarCanciones();
+                    aplicacion.getCanciones().forEach(System.out::println);
                     break;
 
                 case "2":
@@ -271,7 +275,7 @@ public class Menu {
 
                         Cancion cancion = aplicacion.buscarCancionPorId(idCancion);
 
-                        usuario.comprarCancion(cancion);
+                        controlador.comprarCancion(usuario, cancion.getId());
 
                         System.out.println("Compra realizada correctamente.");
                         System.out.println("Canción: " + cancion.getNombre());
@@ -298,7 +302,7 @@ public class Menu {
 
                         BigDecimal monto = new BigDecimal(montoIngresado);
 
-                        String resultado = usuario.recargarSaldo(monto);
+                        String resultado = controlador.recargarSaldo(usuario, monto);
 
                         System.out.println(resultado);
                         System.out.println("Nuevo saldo disponible: $" + usuario.getSaldo());
@@ -584,6 +588,10 @@ public class Menu {
                     break;
 
 
+                case "99":
+                    cambiarContrasenia();
+                    break;
+
                 case "0":
                     cuentaActual = null;
                     System.out.println("Sesión cerrada.");
@@ -605,6 +613,7 @@ public class Menu {
         System.out.println("2. Consultar catálogo de canciones");
         System.out.println("3. Buscar canciones");
         System.out.println("4. Ver Top 3");
+        System.out.println("99. Cambiar contrasena");
         System.out.println("0. Cerrar sesión");
 
     }
@@ -612,7 +621,7 @@ public class Menu {
     // MÉTODO PARA EJECUTAR EL MENÚ DEL ADMINISTRADOR
     public void ejecutarMenuAdministrador() {
 
-        if (!(cuentaActual instanceof model.Administrador)) {
+        if (!(cuentaActual instanceof bl.entities.Administrador)) {
             System.out.println("Debe iniciar sesión como administrador.");
             return;
         }
@@ -627,12 +636,12 @@ public class Menu {
 
                 case "1":
                     System.out.println("\n===== USUARIOS REGISTRADOS =====");
-                    aplicacion.mostrarUsuarios();
+                    aplicacion.getUsuarios().forEach(System.out::println);
                     break;
 
                 case "2":
                     System.out.println("\n===== CATÁLOGO DE CANCIONES =====");
-                    aplicacion.mostrarCanciones();
+                    aplicacion.getCanciones().forEach(System.out::println);
                     break;
 
                 case "3":
@@ -641,6 +650,10 @@ public class Menu {
 
                 case "4":
                     mostrarTop3();
+                    break;
+
+                case "99":
+                    cambiarContrasenia();
                     break;
 
                 case "0":
@@ -770,7 +783,7 @@ public class Menu {
 
                 case "2":
                     System.out.println("\n===== CATÁLOGO DE CANCIONES =====");
-                    aplicacion.mostrarCanciones();
+                    aplicacion.getCanciones().forEach(System.out::println);
                     break;
 
                 case "3":
@@ -787,6 +800,20 @@ public class Menu {
             }
 
         } while (!opcion.equals("0"));
+    }
+    private void cambiarContrasenia() {
+        System.out.print("Contrasena actual: ");
+        String actual = scanner.nextLine();
+        System.out.print("Nueva contrasena: ");
+        String nueva = scanner.nextLine();
+        System.out.print("Confirmacion: ");
+        String confirmacion = scanner.nextLine();
+        try {
+            controlador.cambiarContrasenia(cuentaActual, actual, nueva, confirmacion);
+            System.out.println("Contrasena actualizada");
+        } catch (IllegalArgumentException | IllegalStateException e) {
+            System.out.println(e.getMessage());
+        }
     }
 }
 

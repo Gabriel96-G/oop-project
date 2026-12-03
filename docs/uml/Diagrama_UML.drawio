@@ -1,224 +1,359 @@
-<mxfile host="drawio-plugin" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36" modified="2026-11-08T02:18:36.090Z" version="22.1.22" etag="XXbakSdPX5RXKrCtqIas" type="embed">
-  <diagram name="Página-1" id="242wYGR5I0cZmNTjWPFX">
-    <mxGraphModel dx="4535" dy="1992" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Diagrama UML">
+    <mxGraphModel page="0" grid="1" gridSize="10">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;endArrow=block;endFill=0;startSize=10;endSize=10;" parent="1" source="OMle3TsIGslRs4y4kYot-2" target="cwu9VgQ0zrRXsaxtAYtD-34" edge="1">
+        <mxCell id="titulo" value="Diagrama UML - aplicacion musical" style="text;html=1;fontSize=22;align=left;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="1800" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="leyenda" value="Subrayado: static. Cursiva: abstract. + publico / - privado / # protegido. arg1, arg2: parametros por orden." style="text;html=1;align=left;fontSize=12;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="2500" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="rel0" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;endArrow=block;endFill=0;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="bl.entities.Usuario" target="bl.entities.Cuenta">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="238" y="-11" />
+              <mxPoint x="4648" y="1180.0" />
+              <mxPoint x="4648" y="327.0" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="BsjZn29k4ByEi_7S1U5_-29" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;startArrow=diamondThin;startFill=1;endArrow=none;endFill=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" parent="1" source="OMle3TsIGslRs4y4kYot-2" target="BsjZn29k4ByEi_7S1U5_-18" edge="1">
-          <mxGeometry x="-0.8845" relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="423.5" y="490" />
-              <mxPoint x="730" y="490" />
-              <mxPoint x="730" y="1667.5" />
-            </Array>
-            <mxPoint x="460" y="490" as="sourcePoint" />
-            <mxPoint x="-1040" y="1990" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="OMle3TsIGslRs4y4kYot-2" value="Usuario" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="63.5" y="120" width="360" height="720" as="geometry" />
-        </mxCell>
-        <mxCell id="OMle3TsIGslRs4y4kYot-3" value="&lt;div&gt;-List&amp;lt;String&amp;gt; &lt;u&gt;NACIONALIDADES DISPONIBLES&lt;/u&gt;&lt;/div&gt;&lt;div&gt;-String nombreCompleto&lt;/div&gt;&lt;div&gt;-LocalDate fechaNacimiento&lt;/div&gt;&lt;div&gt;-String nacionalidad&lt;/div&gt;&lt;div&gt;-String cedula&lt;/div&gt;&lt;div&gt;-String avatar&lt;/div&gt;&lt;div&gt;-BigDecimal saldo&lt;/div&gt;&lt;div&gt;-List&amp;lt;Cancion&amp;gt; cancionesCompradas&lt;/div&gt;&lt;div&gt;-List&amp;lt;ListaReproduccion&amp;gt; listasReproduccion&lt;/div&gt;&lt;div&gt;&lt;/div&gt;&lt;div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OMle3TsIGslRs4y4kYot-2" vertex="1">
-          <mxGeometry y="26" width="360" height="134" as="geometry" />
-        </mxCell>
-        <mxCell id="OMle3TsIGslRs4y4kYot-4" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="OMle3TsIGslRs4y4kYot-2" vertex="1">
-          <mxGeometry y="160" width="360" height="8" as="geometry" />
-        </mxCell>
-        <mxCell id="9" value="&lt;div&gt;+Usuario(correo String, usuario String, clave String, confirmacion String, nombre String, nacimiento LocalDate, nacionalidad String, cedula String, avatar String)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+&lt;u&gt;getNacionalidadesDisponibles&lt;/u&gt;()$ List&amp;lt;String&amp;gt;&lt;/div&gt;&lt;div&gt;+getNombreCompleto() String&lt;/div&gt;&lt;div&gt;+setNombreCompleto(nombreCompleto String) void&lt;/div&gt;&lt;div&gt;+getFechaNacimiento() LocalDate&lt;/div&gt;&lt;div&gt;+setFechaNacimiento(fechaNacimiento LocalDate) void&lt;/div&gt;&lt;div&gt;+getNacionalidad() String&lt;/div&gt;&lt;div&gt;+setNacionalidad(nacionalidad String) void&lt;/div&gt;&lt;div&gt;+getCedula() String&lt;/div&gt;&lt;div&gt;+setCedula(cedula String) void&lt;/div&gt;&lt;div&gt;+getSaldo() BigDecimal&lt;/div&gt;&lt;div&gt;+setSaldo(saldo BigDecimal) void&lt;/div&gt;&lt;div&gt;+getCancionesCompradas() List&amp;lt;Cancion&amp;gt;&lt;/div&gt;&lt;div&gt;+getListasReproduccion() List&amp;lt;ListaReproduccion&amp;gt;&lt;/div&gt;&lt;div&gt;+getAvatar() String&lt;/div&gt;&lt;div&gt;+setAvatar(valor String) void&lt;/div&gt;&lt;div&gt;+getRol() String&lt;/div&gt;&lt;div&gt;+toString() String&lt;/div&gt;&lt;div&gt;+esMayorDeEdad() boolean&lt;/div&gt;&lt;div&gt;+recargarSaldo(monto BigDecimal) String&lt;/div&gt;&lt;div&gt;+tieneCancion(cancion Cancion) boolean&lt;/div&gt;&lt;div&gt;+comprarCancion(cancion Cancion) void&lt;/div&gt;&lt;div&gt;+calificarCancion(cancion Cancion, nota double) void&lt;/div&gt;&lt;div&gt;+crearListaReproduccion(nombre String) ListaReproduccion&lt;/div&gt;&lt;div&gt;+agregarCancionALista(lista ListaReproduccion, cancion Cancion) void&lt;/div&gt;&lt;div&gt;+quitarCancionDeLista(lista ListaReproduccion, cancion Cancion) void&lt;/div&gt;&lt;div&gt;+buscarListasPorNombre(texto String) List&amp;lt;ListaReproduccion&amp;gt;&lt;/div&gt;&lt;div&gt;-&lt;u&gt;validarNacionalidad&lt;/u&gt;(valor String)$ String&lt;/div&gt;&lt;div&gt;-setFechaNacimientoValidada(fecha LocalDate) void&lt;/div&gt;&lt;div&gt;-&lt;u&gt;validarDinero&lt;/u&gt;(monto BigDecimal)$ void&lt;/div&gt;&lt;div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="OMle3TsIGslRs4y4kYot-2" vertex="1">
-          <mxGeometry y="168" width="360" height="552" as="geometry" />
-        </mxCell>
-        <mxCell id="3" value="Aplicacion" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-860" y="140" width="700" height="420" as="geometry" />
-        </mxCell>
-        <mxCell id="4" value="- usuarios: List&amp;lt;Usuario&amp;gt;&amp;nbsp;&amp;nbsp;&lt;br&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;- administradores: List&amp;lt;Administrador&amp;gt;&lt;br&gt;&lt;/span&gt;- canciones: List&amp;lt;Cancion&amp;gt;&amp;nbsp;&amp;nbsp;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="3" vertex="1">
-          <mxGeometry y="26" width="700" height="54" as="geometry" />
-        </mxCell>
-        <mxCell id="5" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="3" vertex="1">
-          <mxGeometry y="80" width="700" height="8" as="geometry" />
-        </mxCell>
-        <mxCell id="6" value="&lt;pre style=&quot;font-size: 10px;&quot; dir=&quot;ltr&quot;&gt;&lt;code&gt;+Aplicacion(usuarios List&amp;lt;Usuario&amp;gt;, administradores List&amp;lt;Administrador&amp;gt;, canciones List&amp;lt;Cancion&amp;gt;)&lt;br&gt;+getUsuarios() List&amp;lt;Usuario&amp;gt;&lt;br&gt;+setUsuarios(usuarios List&amp;lt;Usuario&amp;gt;) void&lt;br&gt;+getAdministradores() List&amp;lt;Administrador&amp;gt;&lt;br&gt;+setAdministradores(administradores List&amp;lt;Administrador&amp;gt;) void&lt;br&gt;+getCanciones() List&amp;lt;Cancion&amp;gt;&lt;br&gt;+setCanciones(canciones List&amp;lt;Cancion&amp;gt;) void&lt;br&gt;+iniciarSesion(nombreUsuario String, contrasenia String) Cuenta&lt;br&gt;+buscarCancionPorId(id int) Cancion&lt;br&gt;+buscarCancionesPorNombre(texto String) List&amp;lt;Cancion&amp;gt;&lt;br&gt;+buscarCancionesPorGenero(texto String) List&amp;lt;Cancion&amp;gt;&lt;br&gt;+buscarCancionesPorArtista(texto String) List&amp;lt;Cancion&amp;gt;&lt;br&gt;+registrarUsuario(usuario Usuario) void&lt;br&gt;+registrarAdministrador(administrador Administrador) void&lt;br&gt;+registrarCancion(cancion Cancion) void&lt;br&gt;+mostrarUsuarios() void&lt;br&gt;+mostrarAdministradores() void&lt;br&gt;+mostrarCanciones() void&lt;br&gt;+top3MejorCalificadas() List&amp;lt;Cancion&amp;gt;&lt;br&gt;+top3MasCompradas() List&amp;lt;Cancion&amp;gt;&lt;br&gt;+top3MasIncluidasEnListas() List&amp;lt;Cancion&amp;gt;&lt;br&gt;-contarCompras(cancion Cancion) int&lt;br&gt;-contarEnListas(cancion Cancion) int&lt;br&gt;+toString() String&lt;/code&gt;&lt;/pre&gt;&lt;div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="3" vertex="1">
-          <mxGeometry y="88" width="700" height="332" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-31" value="&lt;code&gt;Cuenta {abstract}&lt;/code&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-720" y="-240" width="400" height="360" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-32" value="&lt;div&gt;- correoElectronico: String&lt;/div&gt;&lt;div&gt;- nombreUsuario: String&lt;/div&gt;&lt;div&gt;- contrasenia: String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="cwu9VgQ0zrRXsaxtAYtD-31" vertex="1">
-          <mxGeometry y="26" width="400" height="64" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-33" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="cwu9VgQ0zrRXsaxtAYtD-31" vertex="1">
-          <mxGeometry y="90" width="400" height="8" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-34" value="&lt;div&gt;# Cuenta(correo: String, usuario: String, clave: String)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ getCorreoElectronico(): String&lt;/div&gt;&lt;div&gt;+ setCorreoElectronico(correoElectronico: String): void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ getNombreUsuario(): String&lt;/div&gt;&lt;div&gt;+ setNombreUsuario(nombreUsuario: String): void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ getContrasenia(): String&lt;/div&gt;&lt;div&gt;+ setContrasenia(contrasenia: String): void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;# &lt;u&gt;requerido&lt;/u&gt;(valor: String, campo: String): String&lt;/div&gt;&lt;div&gt;+ &lt;u&gt;validarContrasenia&lt;/u&gt;(clave: String, confirmacion: String): void&lt;/div&gt;&lt;div&gt;+ autenticar(usuario: String, clave: String): boolean&lt;/div&gt;&lt;div&gt;+ cambiarContrasenia(contraseniaActual: String, nuevaContrasenia: String, confirmacion: String): String&lt;/div&gt;&lt;div&gt;+ getRol(): String {abstract}&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="cwu9VgQ0zrRXsaxtAYtD-31" vertex="1">
-          <mxGeometry y="98" width="400" height="262" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-35" value="Administrador" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-1200" y="260" width="160" height="180" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-37" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="cwu9VgQ0zrRXsaxtAYtD-35" vertex="1">
-          <mxGeometry y="26" width="160" height="34" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-38" value="&lt;div&gt;+ Administrador(correo: String, usuario: String, clave: String, confirmacion: String)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+ getRol(): String&lt;/div&gt;&lt;div&gt;+ toString(): String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="cwu9VgQ0zrRXsaxtAYtD-35" vertex="1">
-          <mxGeometry y="60" width="160" height="120" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;startArrow=blockThin;startFill=0;endSize=10;strokeWidth=1;exitX=-0.001;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;startSize=10;" parent="1" target="cwu9VgQ0zrRXsaxtAYtD-35" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-720.0000000000001" y="-11" as="sourcePoint" />
-            <mxPoint x="-1059.6" y="220" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;endArrow=diamond;endFill=1;startSize=10;endSize=10;" parent="1" source="cwu9VgQ0zrRXsaxtAYtD-43" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-520.1400000000004" y="660" as="sourcePoint" />
-            <mxPoint x="-520.1400000000004" y="560" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-43" value="Cancion" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-820" y="670" width="600" height="820" as="geometry" />
-        </mxCell>
-        <mxCell id="BsjZn29k4ByEi_7S1U5_-15" value="&lt;div&gt;-String nombre&lt;/div&gt;&lt;div&gt;-String genero&lt;/div&gt;&lt;div&gt;-String artista&lt;/div&gt;&lt;div&gt;-String compositor&lt;/div&gt;&lt;div&gt;-LocalDate fechaLanzamiento&lt;/div&gt;&lt;div&gt;-String album&lt;/div&gt;&lt;div&gt;-String caratula&lt;/div&gt;&lt;div&gt;-double calificacion&lt;/div&gt;&lt;div&gt;-int cantidadCalificaciones&lt;/div&gt;&lt;div&gt;-BigDecimal precio&lt;/div&gt;&lt;div&gt;-int &lt;u&gt;contador&lt;/u&gt;&lt;/div&gt;&lt;div&gt;-int id&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="cwu9VgQ0zrRXsaxtAYtD-43" vertex="1">
-          <mxGeometry y="26" width="600" height="204" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-45" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" parent="cwu9VgQ0zrRXsaxtAYtD-43" vertex="1">
-          <mxGeometry y="230" width="600" height="8" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-46" value="&lt;div&gt;+Cancion(nombre String, genero String, artista String, compositor String, fechaLanzamiento LocalDate, album String, caratula String, precio BigDecimal)&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+getNombre() String&lt;/div&gt;&lt;div&gt;+setNombre(nombre String) void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+getGenero() String&lt;/div&gt;&lt;div&gt;+setGenero(genero String) void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+getArtista() String&lt;/div&gt;&lt;div&gt;+setArtista(artista String) void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+getCompositor() String&lt;/div&gt;&lt;div&gt;+setCompositor(compositor String) void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+getFechaLanzamiento() LocalDate&lt;/div&gt;&lt;div&gt;+setFechaLanzamiento(fechaLanzamiento LocalDate) void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+getAlbum() String&lt;/div&gt;&lt;div&gt;+setAlbum(album String) void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+getCaratula() String&lt;/div&gt;&lt;div&gt;+setCaratula(caratula String) void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+getCalificacion() double&lt;/div&gt;&lt;div&gt;+setCalificacion(calificacion double) void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+getCantidadCalificaciones() int&lt;/div&gt;&lt;div&gt;+setCantidadCalificaciones(cantidadCalificaciones int) void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+getPrecio() BigDecimal&lt;/div&gt;&lt;div&gt;+setPrecio(precio BigDecimal) void&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;+getId() int&lt;/div&gt;&lt;div&gt;+toString() String&lt;/div&gt;&lt;div&gt;+equals(cancion Cancion) boolean&lt;/div&gt;&lt;div&gt;+calificar(nota double) String&lt;/div&gt;&lt;div&gt;+reproducir() String&lt;/div&gt;&lt;div&gt;+detener() String&lt;/div&gt;&lt;div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="cwu9VgQ0zrRXsaxtAYtD-43" vertex="1">
-          <mxGeometry y="238" width="600" height="582" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.001;entryY=0.386;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=diamondThin;endFill=1;startSize=10;endSize=10;" parent="1" source="cwu9VgQ0zrRXsaxtAYtD-38" target="6" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-49" value="0..*" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-1040" y="348" width="40" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-50" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-895" y="348" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=diamondThin;endFill=1;startSize=10;endSize=10;" parent="1" source="9" target="6" edge="1">
+        <mxCell id="rel1" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;endArrow=block;endFill=0;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="bl.entities.Administrador" target="bl.entities.Cuenta">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="10" y="414" />
-              <mxPoint x="10" y="414" />
+              <mxPoint x="4648" y="663.5" />
+              <mxPoint x="4648" y="327.0" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-52" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-160" y="378" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-53" value="0..*" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="23.5" y="378" width="40" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-55" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-525" y="560" width="30" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-56" value="0..*" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-520" y="640" width="40" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-57" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.564;entryY=1.001;entryDx=0;entryDy=0;entryPerimeter=0;endArrow=none;endFill=0;" parent="1" edge="1">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-220" y="1148" as="sourcePoint" />
-            <mxPoint x="240.89999999999964" y="840.0019999999997" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-58" value="0..*" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-220" y="1118" width="40" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="cwu9VgQ0zrRXsaxtAYtD-59" value="0..*" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="200" y="840" width="40" height="30" as="geometry" />
-        </mxCell>
-        <mxCell id="BsjZn29k4ByEi_7S1U5_-9" value="«interface» Reproducible" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-1390" y="660" width="220" height="160" as="geometry" />
-        </mxCell>
-        <mxCell id="BsjZn29k4ByEi_7S1U5_-11" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" parent="BsjZn29k4ByEi_7S1U5_-9" vertex="1">
-          <mxGeometry y="26" width="220" height="54" as="geometry" />
-        </mxCell>
-        <mxCell id="BsjZn29k4ByEi_7S1U5_-12" value="&lt;div&gt;+ reproducir(): String&lt;/div&gt;&lt;div&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ detener(): String&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="BsjZn29k4ByEi_7S1U5_-9" vertex="1">
-          <mxGeometry y="80" width="220" height="80" as="geometry" />
-        </mxCell>
-        <mxCell id="BsjZn29k4ByEi_7S1U5_-17" value="" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;fontSize=12;defaultLabelBackgroundColor=page;curved=1;exitX=0;exitY=0.512;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" parent="1" source="BsjZn29k4ByEi_7S1U5_-15" target="BsjZn29k4ByEi_7S1U5_-9" edge="1">
-          <mxGeometry width="160" relative="1" as="geometry">
-            <mxPoint x="-840" y="630" as="sourcePoint" />
-            <mxPoint x="-680" y="630" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="BsjZn29k4ByEi_7S1U5_-24" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;dashed=1;dashPattern=8 8;endArrow=block;endFill=0;" parent="1" source="BsjZn29k4ByEi_7S1U5_-18" target="BsjZn29k4ByEi_7S1U5_-12" edge="1">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
-        <mxCell id="BsjZn29k4ByEi_7S1U5_-18" value="ListaReproduccion" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-1460" y="1240" width="360" height="570" as="geometry" />
-        </mxCell>
-        <mxCell id="BsjZn29k4ByEi_7S1U5_-19" value="&lt;p&gt;- nombre: String&lt;/p&gt;&lt;p&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;- fechaCreacion: LocalDate&lt;/span&gt;&lt;/p&gt;&lt;div&gt;- canciones: List&amp;lt;Cancion&amp;gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;&lt;/span&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="BsjZn29k4ByEi_7S1U5_-18" vertex="1">
-          <mxGeometry y="26" width="360" height="113" as="geometry" />
-        </mxCell>
-        <mxCell id="BsjZn29k4ByEi_7S1U5_-20" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" parent="BsjZn29k4ByEi_7S1U5_-18" vertex="1">
-          <mxGeometry y="139" width="360" height="8" as="geometry" />
-        </mxCell>
-        <mxCell id="BsjZn29k4ByEi_7S1U5_-21" value="+ ListaReproduccion(nombre: String, fechaCreacion: LocalDate, canciones: List&amp;lt;Cancion&amp;gt;)&lt;div&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ ListaReproduccion(nombre: String)&lt;br&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ getNombre(): String&lt;br&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ getFechaCreacion(): LocalDate&lt;br&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ getCanciones(): List&amp;lt;Cancion&amp;gt;&lt;br&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ getCalificacion(): double&lt;br&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ setNombre(nombre: String): void&lt;br&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ setFechaCreacion(fechaCreacion: LocalDate): void&lt;br&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ setCanciones(canciones: List&amp;lt;Cancion&amp;gt;): void&lt;br&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ agregarCancion(cancion: Cancion): void&lt;br&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ quitarCancion(cancion: Cancion): void&lt;br&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ reproducir(): String&lt;br&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ detener(): String&lt;br&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;+ toString(): String&lt;/code&gt;&lt;/pre&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="BsjZn29k4ByEi_7S1U5_-18" vertex="1">
-          <mxGeometry y="147" width="360" height="423" as="geometry" />
-        </mxCell>
-        <mxCell id="BsjZn29k4ByEi_7S1U5_-25" value="" style="edgeStyle=none;curved=0;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;exitX=1;exitY=0.5;exitDx=0;exitDy=0;endArrow=none;endFill=0;startArrow=diamondThin;startFill=0;" parent="1" source="BsjZn29k4ByEi_7S1U5_-21" target="cwu9VgQ0zrRXsaxtAYtD-46" edge="1">
+        <mxCell id="rel2" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;dashed=1;endArrow=block;endFill=0;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="bl.entities.Cancion" target="bl.entities.Reproducible">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="-520" y="1598.5" />
+              <mxPoint x="4648" y="1966.5" />
+              <mxPoint x="4648" y="2827.0" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="BsjZn29k4ByEi_7S1U5_-30" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="480" y="450" width="30" height="30" as="geometry" />
+        <mxCell id="rel3" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;dashed=1;endArrow=block;endFill=0;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="bl.entities.ListaReproduccion" target="bl.entities.Reproducible">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4648" y="2543.0" />
+              <mxPoint x="4648" y="2827.0" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="BsjZn29k4ByEi_7S1U5_-33" value="0..*" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-1030" y="1700" width="40" height="30" as="geometry" />
+        <mxCell id="rel4" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="ui.Main" target="ui.Menu">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="748" y="177.0" />
+              <mxPoint x="748" y="476.0" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="BsjZn29k4ByEi_7S1U5_-34" value="0..*" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-495" y="1600" width="40" height="30" as="geometry" />
+        <mxCell id="rel5" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="ui.Main" target="tl.Controller">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="748" y="177.0" />
+              <mxPoint x="748" y="289.5" />
+              <mxPoint x="792" y="289.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="-39k5wBESXAKy4L071Pb-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;" parent="1" source="-39k5wBESXAKy4L071Pb-9" target="cwu9VgQ0zrRXsaxtAYtD-43" edge="1">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="rel6" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="ui.Menu" target="tl.Controller">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="748" y="476.0" />
+              <mxPoint x="748" y="289.5" />
+              <mxPoint x="792" y="289.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="-39k5wBESXAKy4L071Pb-9" value="ReproductorConsola" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-1840" y="465" width="320" height="308" as="geometry" />
+        <mxCell id="rel7" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="ui.Menu" target="bl.logic.Aplicacion">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="748" y="476.0" />
+              <mxPoint x="748" y="872.5" />
+              <mxPoint x="1572" y="872.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="-39k5wBESXAKy4L071Pb-11" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" parent="-39k5wBESXAKy4L071Pb-9" vertex="1">
-          <mxGeometry y="26" width="320" height="8" as="geometry" />
+        <mxCell id="rel8" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="ui.Menu" target="bl.logic.ReproductorConsola">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="748" y="476.0" />
+              <mxPoint x="748" y="1269.0" />
+              <mxPoint x="1572" y="1269.0" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="-39k5wBESXAKy4L071Pb-10" value="- cola: Queue&amp;lt;Cancion&amp;gt;&lt;br&gt;- cancionActual: Cancion" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="-39k5wBESXAKy4L071Pb-9" vertex="1">
-          <mxGeometry y="34" width="320" height="86" as="geometry" />
+        <mxCell id="rel9" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="tl.Controller" target="bl.logic.GestorCuenta">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1528" y="289.5" />
+              <mxPoint x="1528" y="229.5" />
+              <mxPoint x="1572" y="229.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="10" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="-39k5wBESXAKy4L071Pb-9">
-          <mxGeometry y="120" width="320" height="8" as="geometry" />
+        <mxCell id="rel10" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="tl.Controller" target="bl.logic.GestorCompra">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1528" y="289.5" />
+              <mxPoint x="1528" y="491.0" />
+              <mxPoint x="1572" y="491.0" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="-39k5wBESXAKy4L071Pb-12" value="+ agregarACola(usuario: Usuario, cancion: Cancion): void&lt;br&gt;+ reproducirSiguiente(): String&lt;br&gt;+ detener(): String&lt;br&gt;+ reproducirMuestra(cancion: Cancion): String&lt;br&gt;+ mostrarCola(): String&lt;br&gt;+ cantidadPendientes(): int" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="-39k5wBESXAKy4L071Pb-9" vertex="1">
-          <mxGeometry y="128" width="320" height="180" as="geometry" />
+        <mxCell id="rel11" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="tl.Controller" target="bl.logic.Aplicacion">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1528" y="289.5" />
+              <mxPoint x="1528" y="872.5" />
+              <mxPoint x="1572" y="872.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="-39k5wBESXAKy4L071Pb-14" value="0..*" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-827" y="600" width="40" height="30" as="geometry" />
+        <mxCell id="rel12" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="bl.logic.GestorCuenta" target="dl.daos.CuentaDAO">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2308" y="229.5" />
+              <mxPoint x="2308" y="259.5" />
+              <mxPoint x="2352" y="259.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="-39k5wBESXAKy4L071Pb-24" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;endArrow=open;endFill=0;" parent="1" source="-39k5wBESXAKy4L071Pb-18" target="3" edge="1">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="rel13" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="bl.logic.GestorCompra" target="dl.daos.CompraDAO">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2308" y="491.0" />
+              <mxPoint x="2308" y="573.5" />
+              <mxPoint x="2352" y="573.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="-39k5wBESXAKy4L071Pb-28" value="" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;startSize=8;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;endArrow=open;endFill=0;dashed=1;" parent="1" source="-39k5wBESXAKy4L071Pb-18" target="-39k5wBESXAKy4L071Pb-9" edge="1">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="rel14" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="dl.daos.CuentaDAO" target="dl.Connector">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3088" y="259.5" />
+              <mxPoint x="3088" y="177.0" />
+              <mxPoint x="3132" y="177.0" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="-39k5wBESXAKy4L071Pb-18" value="Menu" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-1840" width="320" height="360" as="geometry" />
+        <mxCell id="rel15" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="dl.daos.CompraDAO" target="dl.Connector">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3088" y="573.5" />
+              <mxPoint x="3088" y="177.0" />
+              <mxPoint x="3132" y="177.0" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="-39k5wBESXAKy4L071Pb-19" value="- scanner: Scanner&lt;br&gt;- aplicacion: Aplicacion&lt;br&gt;- cuentaActual: Cuenta" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="-39k5wBESXAKy4L071Pb-18" vertex="1">
-          <mxGeometry y="26" width="320" height="94" as="geometry" />
+        <mxCell id="rel16" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="dl.Connector" target="dl.DBAccess">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3868" y="177.0" />
+              <mxPoint x="3868" y="341.0" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="-39k5wBESXAKy4L071Pb-20" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" parent="-39k5wBESXAKy4L071Pb-18" vertex="1">
-          <mxGeometry y="120" width="320" height="8" as="geometry" />
+        <mxCell id="rel17" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;dashed=1;endArrow=open;endFill=0;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="bl.entities.Cuenta" target="utils.SeguridadContrasenia">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3912" y="327.0" />
+              <mxPoint x="3912" y="535.0" />
+              <mxPoint x="3868" y="535.0" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="-39k5wBESXAKy4L071Pb-21" value="&lt;div&gt;&lt;div&gt;&lt;div&gt;+Menu(aplicacion Aplicacion)&lt;/div&gt;&lt;div&gt;+ejecutar() void&lt;/div&gt;&lt;div&gt;+iniciarSesion() void&lt;/div&gt;&lt;div&gt;+registrarAdministradorInicial() void&lt;/div&gt;&lt;div&gt;+registrarUsuario() void&lt;/div&gt;&lt;div&gt;+mostrarMenuPrincipal() void&lt;/div&gt;&lt;div&gt;+mostrarMenuUsuario() void&lt;/div&gt;&lt;div&gt;+ejecutarMenuUsuario() void&lt;/div&gt;&lt;div&gt;+mostrarMenuAdministrador() void&lt;/div&gt;&lt;div&gt;+ejecutarMenuAdministrador() void&lt;/div&gt;&lt;div&gt;+leerOpcion() String&lt;/div&gt;&lt;div&gt;-buscarCanciones() void&lt;/div&gt;&lt;div&gt;-mostrarTop3() void&lt;/div&gt;&lt;div&gt;-imprimirTop(top List&amp;lt;Cancion&amp;gt;) void&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" parent="-39k5wBESXAKy4L071Pb-18" vertex="1">
-          <mxGeometry y="128" width="320" height="232" as="geometry" />
+        <mxCell id="rel18" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="tl.Controller" target="bl.exceptions.PersistenciaException">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1528" y="289.5" />
+              <mxPoint x="1528" y="635" />
+              <mxPoint x="2352" y="635" />
+              <mxPoint x="2352" y="721.5" />
+              <mxPoint x="3132" y="721.5" />
+            </Array>
+          </mxGeometry>
         </mxCell>
-        <mxCell id="-39k5wBESXAKy4L071Pb-25" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" parent="1" vertex="1">
-          <mxGeometry x="-895" y="130" width="30" height="30" as="geometry" />
+        <mxCell id="rel19" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;startArrow=diamond;startFill=1;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="bl.entities.Usuario" target="bl.entities.ListaReproduccion">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4648" y="1180.0" />
+              <mxPoint x="4648" y="2543.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label19_0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel19">
+          <mxGeometry x="-0.9" y="-12" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label19_1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel19">
+          <mxGeometry x="0.9" y="-12" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel20" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="bl.entities.Usuario" target="bl.entities.Cancion">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4648" y="1180.0" />
+              <mxPoint x="4648" y="1966.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label20_0" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel20">
+          <mxGeometry x="-0.9" y="-12" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label20_1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel20">
+          <mxGeometry x="0.9" y="-12" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel21" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;startArrow=diamond;startFill=0;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" edge="1" parent="1" source="bl.entities.ListaReproduccion" target="bl.entities.Cancion">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="4648" y="2543.0" />
+              <mxPoint x="4648" y="1966.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label21_0" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel21">
+          <mxGeometry x="-0.9" y="-12" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label21_1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel21">
+          <mxGeometry x="0.9" y="-12" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel22" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;startArrow=diamond;startFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="bl.logic.Aplicacion" target="bl.entities.Usuario">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2308" y="872.5" />
+              <mxPoint x="2308" y="1180.0" />
+              <mxPoint x="3912" y="1180.0" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label22_0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel22">
+          <mxGeometry x="-0.9" y="-12" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label22_1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel22">
+          <mxGeometry x="0.9" y="-12" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel23" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;startArrow=diamond;startFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="bl.logic.Aplicacion" target="bl.entities.Administrador">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2308" y="872.5" />
+              <mxPoint x="3912" y="872.5" />
+              <mxPoint x="3912" y="663.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label23_0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel23">
+          <mxGeometry x="-0.9" y="-12" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label23_1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel23">
+          <mxGeometry x="0.9" y="-12" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel24" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;startArrow=diamond;startFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="bl.logic.Aplicacion" target="bl.entities.Cancion">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2308" y="872.5" />
+              <mxPoint x="2308" y="1966.5" />
+              <mxPoint x="3912" y="1966.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label24_0" value="1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel24">
+          <mxGeometry x="-0.9" y="-12" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label24_1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel24">
+          <mxGeometry x="0.9" y="-12" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel25" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="bl.logic.ReproductorConsola" target="bl.entities.Cancion">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2308" y="1269.0" />
+              <mxPoint x="2308" y="1966.5" />
+              <mxPoint x="3912" y="1966.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="label25_0" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel25">
+          <mxGeometry x="-0.9" y="-12" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="label25_1" value="0..*" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" connectable="0" parent="rel25">
+          <mxGeometry x="0.9" y="-12" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="package0" value="ui" style="rounded=0;html=1;fillColor=#dce6f2;strokeColor=#50637a;fontStyle=1;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="40" y="95" width="680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="package1" value="tl" style="rounded=0;html=1;fillColor=#dce6f2;strokeColor=#50637a;fontStyle=1;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="820" y="95" width="680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="package2" value="bl.logic" style="rounded=0;html=1;fillColor=#dce6f2;strokeColor=#50637a;fontStyle=1;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="1600" y="95" width="680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="package3" value="dl.daos" style="rounded=0;html=1;fillColor=#dce6f2;strokeColor=#50637a;fontStyle=1;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="2380" y="95" width="680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="package4" value="dl / utils / excepciones" style="rounded=0;html=1;fillColor=#dce6f2;strokeColor=#50637a;fontStyle=1;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="3160" y="95" width="680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="package5" value="bl.entities" style="rounded=0;html=1;fillColor=#dce6f2;strokeColor=#50637a;fontStyle=1;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="3940" y="95" width="680" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="ui.Main" value="&lt;b&gt;Main&lt;/b&gt;&lt;hr/&gt;+ Main()&lt;br/&gt;&lt;u&gt;+ main(arg1: String[]): void&lt;/u&gt;" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="40" y="135" width="680" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="ui.Menu" value="&lt;b&gt;Menu&lt;/b&gt;&lt;hr/&gt;- scanner: Scanner {readOnly}&lt;br/&gt;- aplicacion: Aplicacion {readOnly}&lt;br/&gt;- controlador: Controller {readOnly}&lt;br/&gt;- cuentaActual: Cuenta&lt;br/&gt;&lt;br/&gt;+ Menu(arg1: Controller)&lt;br/&gt;+ iniciarSesion(): void&lt;br/&gt;+ registrarAdministradorInicial(): void&lt;br/&gt;+ registrarUsuario(): void&lt;br/&gt;+ mostrarMenuUsuario(): void&lt;br/&gt;+ ejecutarMenuUsuario(): void&lt;br/&gt;+ mostrarMenuAdministrador(): void&lt;br/&gt;+ ejecutarMenuAdministrador(): void&lt;br/&gt;- buscarCanciones(): void&lt;br/&gt;- mostrarTop3(): void&lt;br/&gt;- imprimirTop(arg1: List&amp;lt;Cancion&amp;gt;): void&lt;br/&gt;+ mostrarMenuPrincipal(): void&lt;br/&gt;+ leerOpcion(): String&lt;br/&gt;+ ejecutar(): void&lt;br/&gt;- cambiarContrasenia(): void" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="40" y="299" width="680" height="354" as="geometry" />
+        </mxCell>
+        <mxCell id="tl.Controller" value="&lt;b&gt;Controller&lt;/b&gt;&lt;hr/&gt;- aplicacion: Aplicacion {readOnly}&lt;br/&gt;- cuentas: GestorCuenta {readOnly}&lt;br/&gt;- compras: GestorCompra {readOnly}&lt;br/&gt;&lt;br/&gt;+ Controller(arg1: Aplicacion)&lt;br/&gt;+ getAplicacion(): Aplicacion&lt;br/&gt;+ cargarCuentas(): void&lt;br/&gt;+ cargarCatalogo(): void&lt;br/&gt;+ iniciarSesion(arg1: String, arg2: String): Cuenta&lt;br/&gt;+ registrarUsuario(arg1: Usuario): void&lt;br/&gt;+ registrarAdministrador(arg1: Administrador): void&lt;br/&gt;+ existeAdministrador(): boolean&lt;br/&gt;+ comprarCancion(arg1: Usuario, arg2: int): void&lt;br/&gt;+ recargarSaldo(arg1: Usuario, arg2: BigDecimal): String&lt;br/&gt;+ cambiarContrasenia(arg1: Cuenta, arg2: String, arg3: String, arg4: String): void&lt;br/&gt;- vincularCompras(arg1: Usuario): void&lt;br/&gt;- error(arg1: SQLException): PersistenciaException" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="820" y="135" width="680" height="309" as="geometry" />
+        </mxCell>
+        <mxCell id="bl.logic.GestorCuenta" value="&lt;b&gt;GestorCuenta&lt;/b&gt;&lt;hr/&gt;- cuentas: CuentaDAO {readOnly}&lt;br/&gt;&lt;br/&gt;+ GestorCuenta(arg1: CuentaDAO)&lt;br/&gt;+ listar(): List&amp;lt;Cuenta&amp;gt;&lt;br/&gt;+ existeAdministrador(): boolean&lt;br/&gt;+ registrarUsuario(arg1: Usuario): void&lt;br/&gt;+ registrarAdministrador(arg1: Administrador): void&lt;br/&gt;+ iniciarSesion(arg1: String, arg2: String): Cuenta&lt;br/&gt;+ cambiarContrasenia(arg1: Cuenta, arg2: String, arg3: String, arg4: String): void" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="1600" y="135" width="680" height="189" as="geometry" />
+        </mxCell>
+        <mxCell id="bl.logic.GestorCompra" value="&lt;b&gt;GestorCompra&lt;/b&gt;&lt;hr/&gt;- compras: CompraDAO {readOnly}&lt;br/&gt;&lt;br/&gt;+ GestorCompra(arg1: CompraDAO)&lt;br/&gt;+ cargarCompras(arg1: Usuario): void&lt;br/&gt;+ comprarCancion(arg1: Usuario, arg2: int): void&lt;br/&gt;+ recargarSaldo(arg1: Usuario, arg2: BigDecimal): void&lt;br/&gt;+ listarCatalogo(): List&amp;lt;Cancion&amp;gt;&lt;br/&gt;- validarUsuario(arg1: Usuario): void" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="1600" y="404" width="680" height="174" as="geometry" />
+        </mxCell>
+        <mxCell id="bl.logic.Aplicacion" value="&lt;b&gt;Aplicacion&lt;/b&gt;&lt;hr/&gt;- usuarios: List&amp;lt;Usuario&amp;gt;&lt;br/&gt;- administradores: List&amp;lt;Administrador&amp;gt;&lt;br/&gt;- canciones: List&amp;lt;Cancion&amp;gt;&lt;br/&gt;&lt;br/&gt;+ Aplicacion(arg1: List&amp;lt;Usuario&amp;gt;, arg2: List&amp;lt;Administrador&amp;gt;, arg3: List&amp;lt;Cancion&amp;gt;)&lt;br/&gt;+ getUsuarios(): List&amp;lt;Usuario&amp;gt;&lt;br/&gt;+ setUsuarios(arg1: List&amp;lt;Usuario&amp;gt;): void&lt;br/&gt;+ getAdministradores(): List&amp;lt;Administrador&amp;gt;&lt;br/&gt;+ setAdministradores(arg1: List&amp;lt;Administrador&amp;gt;): void&lt;br/&gt;+ getCanciones(): List&amp;lt;Cancion&amp;gt;&lt;br/&gt;+ setCanciones(arg1: List&amp;lt;Cancion&amp;gt;): void&lt;br/&gt;+ iniciarSesion(arg1: String, arg2: String): Cuenta&lt;br/&gt;+ buscarCancionPorId(arg1: int): Cancion&lt;br/&gt;+ buscarCancionesPorNombre(arg1: String): List&amp;lt;Cancion&amp;gt;&lt;br/&gt;+ buscarCancionesPorGenero(arg1: String): List&amp;lt;Cancion&amp;gt;&lt;br/&gt;+ buscarCancionesPorArtista(arg1: String): List&amp;lt;Cancion&amp;gt;&lt;br/&gt;+ registrarUsuario(arg1: Usuario): void&lt;br/&gt;+ registrarAdministrador(arg1: Administrador): void&lt;br/&gt;+ registrarCancion(arg1: Cancion): void&lt;br/&gt;+ top3MejorCalificadas(): List&amp;lt;Cancion&amp;gt;&lt;br/&gt;- contarCompras(arg1: Cancion): int&lt;br/&gt;- contarEnListas(arg1: Cancion): int&lt;br/&gt;+ top3MasCompradas(): List&amp;lt;Cancion&amp;gt;&lt;br/&gt;+ top3MasIncluidasEnListas(): List&amp;lt;Cancion&amp;gt;&lt;br/&gt;+ toString(): String" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="1600" y="658" width="680" height="429" as="geometry" />
+        </mxCell>
+        <mxCell id="bl.logic.ReproductorConsola" value="&lt;b&gt;ReproductorConsola&lt;/b&gt;&lt;hr/&gt;- cola: Queue&amp;lt;Cancion&amp;gt; {readOnly}&lt;br/&gt;- cancionActual: Cancion&lt;br/&gt;&lt;br/&gt;+ ReproductorConsola()&lt;br/&gt;+ agregarACola(arg1: Usuario, arg2: Cancion): void&lt;br/&gt;+ reproducirSiguiente(): String&lt;br/&gt;+ detener(): String&lt;br/&gt;+ reproducirMuestra(arg1: Cancion): String&lt;br/&gt;+ mostrarCola(): String&lt;br/&gt;+ cantidadPendientes(): int" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="1600" y="1167" width="680" height="204" as="geometry" />
+        </mxCell>
+        <mxCell id="dl.daos.CuentaDAO" value="&lt;b&gt;CuentaDAO&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;- SELECT: String {readOnly}&lt;/u&gt;&lt;br/&gt;&lt;br/&gt;+ CuentaDAO()&lt;br/&gt;+ buscarPorId(arg1: int): Cuenta&lt;br/&gt;+ buscarPorNombreUsuario(arg1: String): Cuenta&lt;br/&gt;- buscar(arg1: String, arg2: Object): Cuenta&lt;br/&gt;+ listar(): List&amp;lt;Cuenta&amp;gt;&lt;br/&gt;+ existeAdministrador(): boolean&lt;br/&gt;+ guardarUsuario(arg1: Usuario): void&lt;br/&gt;+ guardarAdministrador(arg1: Administrador): void&lt;br/&gt;- insertarCuenta(arg1: Connection, arg2: Cuenta): int&lt;br/&gt;+ actualizarContrasenia(arg1: int, arg2: String, arg3: String): void&lt;br/&gt;- reconstruir(arg1: ResultSet): Cuenta" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="2380" y="135" width="680" height="249" as="geometry" />
+        </mxCell>
+        <mxCell id="dl.daos.CompraDAO" value="&lt;b&gt;CompraDAO&lt;/b&gt;&lt;hr/&gt;+ CompraDAO()&lt;br/&gt;+ existeCompra(arg1: int, arg2: int): boolean&lt;br/&gt;- existeCompra(arg1: Connection, arg2: int, arg3: int): boolean&lt;br/&gt;+ comprar(arg1: int, arg2: int): BigDecimal&lt;br/&gt;+ recargarSaldo(arg1: int, arg2: BigDecimal): BigDecimal&lt;br/&gt;- bloquearSaldo(arg1: Connection, arg2: int): BigDecimal&lt;br/&gt;- actualizarSaldo(arg1: Connection, arg2: int, arg3: BigDecimal): void&lt;br/&gt;+ listarCompradas(arg1: int): List&amp;lt;Cancion&amp;gt;&lt;br/&gt;+ listarCatalogo(): List&amp;lt;Cancion&amp;gt;&lt;br/&gt;+ buscarCancionPorId(arg1: int): Cancion&lt;br/&gt;- consultarCanciones(arg1: String, arg2: Integer): List&amp;lt;Cancion&amp;gt;" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="2380" y="464" width="680" height="219" as="geometry" />
+        </mxCell>
+        <mxCell id="dl.Connector" value="&lt;b&gt;Connector&lt;/b&gt;&lt;hr/&gt;- Connector()&lt;br/&gt;&lt;u&gt;+ getConnection(): Connection&lt;/u&gt;" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="3160" y="135" width="680" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="dl.DBAccess" value="&lt;b&gt;DBAccess&lt;/b&gt;&lt;hr/&gt;- DBAccess()&lt;br/&gt;&lt;u&gt;+ abrirConexion(arg1: Properties): Connection&lt;/u&gt;" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="3160" y="299" width="680" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="utils.SeguridadContrasenia" value="&lt;b&gt;SeguridadContrasenia&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;- ITERACIONES: int {readOnly}&lt;/u&gt;&lt;br/&gt;&lt;br/&gt;- SeguridadContrasenia()&lt;br/&gt;&lt;u&gt;+ generarHash(arg1: String): String&lt;/u&gt;&lt;br/&gt;&lt;u&gt;+ verificar(arg1: String, arg2: String): boolean&lt;/u&gt;&lt;br/&gt;&lt;u&gt;- derivar(arg1: String, arg2: byte[], arg3: int): byte[]&lt;/u&gt;" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="3160" y="463" width="680" height="144" as="geometry" />
+        </mxCell>
+        <mxCell id="bl.exceptions.PersistenciaException" value="&lt;b&gt;PersistenciaException&lt;/b&gt;&lt;hr/&gt;+ PersistenciaException(arg1: String, arg2: Throwable)" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="3160" y="687" width="680" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="bl.entities.Cuenta" value="&lt;b&gt;Cuenta {abstract}&lt;/b&gt;&lt;hr/&gt;- id: int&lt;br/&gt;- correoElectronico: String&lt;br/&gt;- nombreUsuario: String&lt;br/&gt;- contrasenia: String&lt;br/&gt;&lt;br/&gt;# Cuenta(arg1: String, arg2: String, arg3: String)&lt;br/&gt;&lt;u&gt;# requerido(arg1: String, arg2: String): String&lt;/u&gt;&lt;br/&gt;&lt;u&gt;+ validarContrasenia(arg1: String, arg2: String): void&lt;/u&gt;&lt;br/&gt;+ autenticar(arg1: String, arg2: String): boolean&lt;br/&gt;&lt;i&gt;+ getRol(): String&lt;/i&gt;&lt;br/&gt;+ getCorreoElectronico(): String&lt;br/&gt;+ setCorreoElectronico(arg1: String): void&lt;br/&gt;+ getNombreUsuario(): String&lt;br/&gt;+ setNombreUsuario(arg1: String): void&lt;br/&gt;+ getContrasenia(): String&lt;br/&gt;+ setContrasenia(arg1: String): void&lt;br/&gt;+ prepararCambioContrasenia(arg1: String, arg2: String, arg3: String): String&lt;br/&gt;+ cambiarContrasenia(arg1: String, arg2: String, arg3: String): String&lt;br/&gt;# Cuenta(arg1: int, arg2: String, arg3: String, arg4: String)&lt;br/&gt;+ getId(): int&lt;br/&gt;+ asignarId(arg1: int): void&lt;br/&gt;+ actualizarHash(arg1: String): void" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="3940" y="135" width="680" height="384" as="geometry" />
+        </mxCell>
+        <mxCell id="bl.entities.Administrador" value="&lt;b&gt;Administrador&lt;/b&gt;&lt;hr/&gt;+ Administrador(arg1: String, arg2: String, arg3: String, arg4: String)&lt;br/&gt;+ getRol(): String&lt;br/&gt;+ toString(): String&lt;br/&gt;- Administrador(arg1: int, arg2: String, arg3: String, arg4: String)&lt;br/&gt;&lt;u&gt;+ desdePersistencia(arg1: int, arg2: String, arg3: String, arg4: String): Administrador&lt;/u&gt;" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="3940" y="599" width="680" height="129" as="geometry" />
+        </mxCell>
+        <mxCell id="bl.entities.Usuario" value="&lt;b&gt;Usuario&lt;/b&gt;&lt;hr/&gt;&lt;u&gt;- NACIONALIDADES_DISPONIBLES: List&amp;lt;String&amp;gt; {readOnly}&lt;/u&gt;&lt;br/&gt;- nombreCompleto: String&lt;br/&gt;- fechaNacimiento: LocalDate&lt;br/&gt;- nacionalidad: String&lt;br/&gt;- cedula: String&lt;br/&gt;- avatar: String&lt;br/&gt;- saldo: BigDecimal&lt;br/&gt;- cancionesCompradas: List&amp;lt;Cancion&amp;gt;&lt;br/&gt;- listasReproduccion: List&amp;lt;ListaReproduccion&amp;gt;&lt;br/&gt;&lt;br/&gt;+ Usuario(arg1: String, arg2: String, arg3: String, arg4: String, arg5: String, arg6: LocalDate, arg7: String, arg8: String, arg9: String)&lt;br/&gt;&lt;u&gt;+ getNacionalidadesDisponibles(): List&amp;lt;String&amp;gt;&lt;/u&gt;&lt;br/&gt;+ getNombreCompleto(): String&lt;br/&gt;+ setNombreCompleto(arg1: String): void&lt;br/&gt;+ getFechaNacimiento(): LocalDate&lt;br/&gt;+ setFechaNacimiento(arg1: LocalDate): void&lt;br/&gt;+ getNacionalidad(): String&lt;br/&gt;+ setNacionalidad(arg1: String): void&lt;br/&gt;+ getCedula(): String&lt;br/&gt;+ setCedula(arg1: String): void&lt;br/&gt;+ getSaldo(): BigDecimal&lt;br/&gt;+ setSaldo(arg1: BigDecimal): void&lt;br/&gt;+ getCancionesCompradas(): List&amp;lt;Cancion&amp;gt;&lt;br/&gt;+ getListasReproduccion(): List&amp;lt;ListaReproduccion&amp;gt;&lt;br/&gt;+ toString(): String&lt;br/&gt;&lt;u&gt;- validarNacionalidad(arg1: String): String&lt;/u&gt;&lt;br/&gt;+ esMayorDeEdad(): boolean&lt;br/&gt;+ recargarSaldo(arg1: BigDecimal): String&lt;br/&gt;+ getRol(): String&lt;br/&gt;+ getAvatar(): String&lt;br/&gt;+ setAvatar(arg1: String): void&lt;br/&gt;- setFechaNacimientoValidada(arg1: LocalDate): void&lt;br/&gt;&lt;u&gt;- validarDinero(arg1: BigDecimal): void&lt;/u&gt;&lt;br/&gt;+ tieneCancion(arg1: Cancion): boolean&lt;br/&gt;+ comprarCancion(arg1: Cancion): void&lt;br/&gt;+ calificarCancion(arg1: Cancion, arg2: double): void&lt;br/&gt;+ crearListaReproduccion(arg1: String): ListaReproduccion&lt;br/&gt;+ agregarCancionALista(arg1: ListaReproduccion, arg2: Cancion): void&lt;br/&gt;+ buscarListasPorNombre(arg1: String): List&amp;lt;ListaReproduccion&amp;gt;&lt;br/&gt;+ quitarCancionDeLista(arg1: ListaReproduccion, arg2: Cancion): void&lt;br/&gt;- Usuario(arg1: int, arg2: String, arg3: String, arg4: String, arg5: String, arg6: LocalDate, arg7: String, arg8: String, arg9: String, arg10: BigDecimal)&lt;br/&gt;&lt;u&gt;+ desdePersistencia(arg1: int, arg2: String, arg3: String, arg4: String, arg5: String, arg6: LocalDate, arg7: String, arg8: String, arg9: String, arg10: BigDecimal): Usuario&lt;/u&gt;&lt;br/&gt;+ cargarCompras(arg1: List&amp;lt;Cancion&amp;gt;): void&lt;br/&gt;+ confirmarCompra(arg1: Cancion, arg2: BigDecimal): void" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="3940" y="808" width="680" height="744" as="geometry" />
+        </mxCell>
+        <mxCell id="bl.entities.Cancion" value="&lt;b&gt;Cancion&lt;/b&gt;&lt;hr/&gt;- nombre: String&lt;br/&gt;- genero: String&lt;br/&gt;- artista: String&lt;br/&gt;- compositor: String&lt;br/&gt;- fechaLanzamiento: LocalDate&lt;br/&gt;- album: String&lt;br/&gt;- caratula: String&lt;br/&gt;- calificacion: double&lt;br/&gt;- cantidadCalificaciones: int&lt;br/&gt;- precio: BigDecimal&lt;br/&gt;- id: int&lt;br/&gt;&lt;br/&gt;+ Cancion(arg1: String, arg2: String, arg3: String, arg4: String, arg5: LocalDate, arg6: String, arg7: String, arg8: BigDecimal)&lt;br/&gt;+ getNombre(): String&lt;br/&gt;+ getGenero(): String&lt;br/&gt;+ getArtista(): String&lt;br/&gt;+ getCompositor(): String&lt;br/&gt;+ getFechaLanzamiento(): LocalDate&lt;br/&gt;+ getAlbum(): String&lt;br/&gt;+ getCaratula(): String&lt;br/&gt;+ getCalificacion(): double&lt;br/&gt;+ getCantidadCalificaciones(): int&lt;br/&gt;+ getPrecio(): BigDecimal&lt;br/&gt;+ getId(): int&lt;br/&gt;+ setNombre(arg1: String): void&lt;br/&gt;+ setGenero(arg1: String): void&lt;br/&gt;+ setArtista(arg1: String): void&lt;br/&gt;+ setCompositor(arg1: String): void&lt;br/&gt;+ setFechaLanzamiento(arg1: LocalDate): void&lt;br/&gt;+ setAlbum(arg1: String): void&lt;br/&gt;+ setCaratula(arg1: String): void&lt;br/&gt;+ setCalificacion(arg1: double): void&lt;br/&gt;+ setCantidadCalificaciones(arg1: int): void&lt;br/&gt;+ setPrecio(arg1: BigDecimal): void&lt;br/&gt;+ toString(): String&lt;br/&gt;+ equals(arg1: Object): boolean&lt;br/&gt;+ hashCode(): int&lt;br/&gt;+ asignarId(arg1: int): void&lt;br/&gt;+ calificar(arg1: double): String&lt;br/&gt;+ reproducir(): String&lt;br/&gt;+ detener(): String" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="3940" y="1632" width="680" height="669" as="geometry" />
+        </mxCell>
+        <mxCell id="bl.entities.ListaReproduccion" value="&lt;b&gt;ListaReproduccion&lt;/b&gt;&lt;hr/&gt;- nombre: String&lt;br/&gt;- fechaCreacion: LocalDate&lt;br/&gt;- canciones: List&amp;lt;Cancion&amp;gt;&lt;br/&gt;&lt;br/&gt;+ ListaReproduccion(arg1: String, arg2: LocalDate, arg3: List&amp;lt;Cancion&amp;gt;)&lt;br/&gt;+ ListaReproduccion(arg1: String)&lt;br/&gt;+ getNombre(): String&lt;br/&gt;+ getFechaCreacion(): LocalDate&lt;br/&gt;+ getCanciones(): List&amp;lt;Cancion&amp;gt;&lt;br/&gt;+ getCalificacion(): double&lt;br/&gt;+ setNombre(arg1: String): void&lt;br/&gt;+ setFechaCreacion(arg1: LocalDate): void&lt;br/&gt;+ setCanciones(arg1: List&amp;lt;Cancion&amp;gt;): void&lt;br/&gt;+ agregarCancion(arg1: Cancion): void&lt;br/&gt;+ quitarCancion(arg1: Cancion): void&lt;br/&gt;+ reproducir(): String&lt;br/&gt;+ detener(): String&lt;br/&gt;+ toString(): String" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="3940" y="2381" width="680" height="324" as="geometry" />
+        </mxCell>
+        <mxCell id="bl.entities.Reproducible" value="&lt;b&gt;&amp;lt;&amp;lt;interface&amp;gt;&amp;gt; Reproducible&lt;/b&gt;&lt;hr/&gt;&lt;i&gt;+ reproducir(): String&lt;/i&gt;&lt;br/&gt;&lt;i&gt;+ detener(): String&lt;/i&gt;" style="rounded=0;html=1;whiteSpace=wrap;align=left;verticalAlign=top;spacing=10;fontSize=11;fillColor=#ffffff;strokeColor=#50637a;fontColor=#14273b;labelBackgroundColor=#ffffff;" vertex="1" parent="1">
+          <mxGeometry x="3940" y="2785" width="680" height="84" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>

@@ -1,8 +1,8 @@
 
-package servicio;
+package bl.logic;
 
-import model.Cancion;
-import model.Usuario;
+import bl.entities.Cancion;
+import bl.entities.Usuario;
 
 import java.util.ArrayDeque;
 import java.util.Queue;
