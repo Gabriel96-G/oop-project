@@ -613,6 +613,7 @@ public class Menu {
         System.out.println("2. Consultar catálogo de canciones");
         System.out.println("3. Buscar canciones");
         System.out.println("4. Ver Top 3");
+        System.out.println("5. Subir canción");
         System.out.println("99. Cambiar contrasena");
         System.out.println("0. Cerrar sesión");
 
@@ -652,6 +653,10 @@ public class Menu {
                     mostrarTop3();
                     break;
 
+                case "5":
+                    subirCancion();
+                    break;
+
                 case "99":
                     cambiarContrasenia();
                     break;
@@ -667,6 +672,41 @@ public class Menu {
             }
 
         } while (!opcion.equals("0"));
+    }
+
+    // MÉTODO PARA QUE EL ADMINISTRADOR SUBA UNA CANCIÓN AL CATÁLOGO
+    private void subirCancion() {
+        System.out.println("\n===== SUBIR CANCIÓN =====");
+        try {
+            System.out.print("Nombre: ");
+            String nombre = scanner.nextLine().trim();
+            System.out.print("Género: ");
+            String genero = scanner.nextLine().trim();
+            System.out.print("Artista: ");
+            String artista = scanner.nextLine().trim();
+            System.out.print("Compositor: ");
+            String compositor = scanner.nextLine().trim();
+            System.out.print("Fecha de lanzamiento (AAAA-MM-DD): ");
+            LocalDate fecha = LocalDate.parse(scanner.nextLine().trim());
+            System.out.print("Álbum (Enter si no tiene): ");
+            String album = scanner.nextLine().trim();
+            System.out.print("Carátula (Enter para la predeterminada): ");
+            String caratula = scanner.nextLine().trim();
+            System.out.print("Precio en dólares: ");
+            BigDecimal precio = new BigDecimal(scanner.nextLine().trim());
+
+            if (album.isEmpty()) {
+                album = null;
+            }
+            if (caratula.isEmpty()) {
+                caratula = "caratula_predeterminada.png";
+            }
+
+            Cancion cancion = controlador.registrarCancion(nombre, genero, artista, compositor, fecha, album, caratula, precio);
+            System.out.println("Canción subida correctamente. ID: " + cancion.getId());
+        } catch (RuntimeException e) {
+            System.out.println("No se pudo subir la canción: " + e.getMessage());
+        }
     }
 
     // MÉTODO PARA BUSCAR CANCIONES POR NOMBRE, GÉNERO O ARTISTA

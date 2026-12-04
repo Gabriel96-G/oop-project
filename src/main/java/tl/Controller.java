@@ -6,16 +6,19 @@ import bl.exceptions.PersistenciaException;
 import dl.daos.*;
 import java.math.BigDecimal;
 import java.sql.SQLException;
+import java.time.LocalDate;
 
 public class Controller {
     private final Aplicacion aplicacion;
     private final GestorCuenta cuentas;
     private final GestorCompra compras;
+    private final GestorCancion gestorCanciones;
 
     public Controller(Aplicacion aplicacion) {
         this.aplicacion = aplicacion;
         this.cuentas = new GestorCuenta(new CuentaDAO());
         this.compras = new GestorCompra(new CompraDAO());
+        this.gestorCanciones = new GestorCancion(new CancionDAO());
     }
 
     public Aplicacion getAplicacion() { return aplicacion; }
@@ -71,6 +74,17 @@ public class Controller {
     public void registrarAdministrador(Administrador administrador) {
         try { cuentas.registrarAdministrador(administrador); aplicacion.registrarAdministrador(administrador); }
         catch (SQLException e) { throw error(e); }
+    }
+
+    public Cancion registrarCancion(String nombre, String genero, String artista, String compositor, LocalDate fechaLanzamiento, String album, String caratula, BigDecimal precio) {
+        try {
+            Cancion cancion = gestorCanciones.registrarCancion(nombre, genero, artista,
+                    compositor, fechaLanzamiento, album, caratula, precio);
+            aplicacion.registrarCancion(cancion);
+            return cancion;
+        } catch (SQLException e) {
+            throw error(e);
+        }
     }
 
     public boolean existeAdministrador() {
