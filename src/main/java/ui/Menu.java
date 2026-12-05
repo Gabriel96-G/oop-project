@@ -151,11 +151,21 @@ public class Menu {
                 }
             }
 
-            System.out.print("Contraseña: ");
-            String contrasenia = scanner.nextLine();
-
-            System.out.print("Confirmar contraseña: ");
-            String confirmacion = scanner.nextLine();
+            String contrasenia;
+            String confirmacion;
+            while (true) {
+                System.out.print("Contraseña: ");
+                contrasenia = scanner.nextLine();
+                System.out.print("Confirmar contraseña: ");
+                confirmacion = scanner.nextLine();
+                try {
+                    Cuenta.validarContrasenia(contrasenia, confirmacion);
+                    break;
+                } catch (IllegalArgumentException e) { // que tire el error en el momento de si la contraseña no cumple con los parametros correctos y que saca a la persona al menu anterior
+                    System.out.println("Error: " + e.getMessage());
+                    System.out.println("Intente de nuevo.");
+                }
+            }
 
             System.out.print("Nombre completo: ");
             String nombreCompleto = scanner.nextLine().trim();
@@ -335,7 +345,7 @@ public class Menu {
                                     "La calificación debe ser un número válido.");
                         }
 
-                        usuario.calificarCancion(cancion, nota);
+                        controlador.calificarCancion(usuario,cancion, nota);
 
                         System.out.println("Calificación registrada correctamente.");
                         System.out.println("Canción: " + cancion.getNombre());

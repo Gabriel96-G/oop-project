@@ -13,12 +13,14 @@ public class Controller {
     private final GestorCuenta cuentas;
     private final GestorCompra compras;
     private final GestorCancion gestorCanciones;
+    private final GestorCalificacion calificaciones;
 
     public Controller(Aplicacion aplicacion) {
         this.aplicacion = aplicacion;
         this.cuentas = new GestorCuenta(new CuentaDAO());
         this.compras = new GestorCompra(new CompraDAO());
         this.gestorCanciones = new GestorCancion(new CancionDAO());
+        this.calificaciones = new GestorCalificacion(new CalificacionDAO());
     }
 
     public Aplicacion getAplicacion() { return aplicacion; }
@@ -37,6 +39,7 @@ public class Controller {
     public void cargarCatalogo() {
         try {
             aplicacion.setCanciones(compras.listarCatalogo());
+            calificaciones.cargarCalificaciones(aplicacion.getCanciones());
             for (Usuario usuario : aplicacion.getUsuarios()) {
                 compras.cargarCompras(usuario);
                 vincularCompras(usuario);
@@ -82,6 +85,14 @@ public class Controller {
                     compositor, fechaLanzamiento, album, caratula, precio);
             aplicacion.registrarCancion(cancion);
             return cancion;
+        } catch (SQLException e) {
+            throw error(e);
+        }
+    }
+
+    public void calificarCancion(Usuario usuario, Cancion cancion, double nota) {
+        try {
+            calificaciones.calificarCancion(usuario, cancion, nota);
         } catch (SQLException e) {
             throw error(e);
         }
