@@ -371,7 +371,7 @@ public class Menu {
                         String nombreLista = scanner.nextLine().trim();
 
                         ListaReproduccion nuevaLista =
-                                usuario.crearListaReproduccion(nombreLista);
+                                controlador.crearListaReproduccion(usuario, nombreLista);
 
                         System.out.println("Lista de reproducción creada correctamente.");
                         System.out.println("Nombre: " + nuevaLista.getNombre());
@@ -417,7 +417,7 @@ public class Menu {
 
                         Cancion cancion = aplicacion.buscarCancionPorId(idCancion);
 
-                        usuario.agregarCancionALista(listaSeleccionada, cancion);
+                        controlador.agregarCancionALista(usuario, listaSeleccionada, cancion);
 
                         System.out.println("Canción agregada correctamente.");
                         System.out.println("Lista: " + listaSeleccionada.getNombre());
@@ -586,7 +586,7 @@ public class Menu {
                         int idCancion = Integer.parseInt(scanner.nextLine().trim());
 
                         Cancion cancion = aplicacion.buscarCancionPorId(idCancion);
-                        usuario.quitarCancionDeLista(listaSeleccionada, cancion);
+                        controlador.quitarCancionDeLista(usuario, listaSeleccionada, cancion);
 
                         System.out.println("La canción fue quitada de la lista.");
 

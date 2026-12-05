@@ -273,6 +273,15 @@ public class Usuario extends Cuenta {
     public void cargarCompras(List<Cancion> compras) {
         cancionesCompradas = new ArrayList<>(compras);
     }
+
+    public void cargarListas(List<ListaReproduccion> listas) { // Reemplaza las listas al cargar de la base de datos
+        listasReproduccion = new ArrayList<>(listas);
+    }
+
+    public void agregarListaGuardada(ListaReproduccion lista) { // Agrega una lista que ya se guardó.
+        listasReproduccion.add(lista);
+    }
+
     public void confirmarCompra(Cancion cancion, BigDecimal saldoConfirmado) {
         if (!tieneCancion(cancion)) cancionesCompradas.add(cancion);
         setSaldo(saldoConfirmado);

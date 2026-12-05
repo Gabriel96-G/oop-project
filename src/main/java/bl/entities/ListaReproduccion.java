@@ -11,6 +11,7 @@ public class ListaReproduccion implements Reproducible {
     private String nombre;
     private LocalDate fechaCreacion;
     private List<Cancion> canciones;
+    private int id; // generado por MySQL
 
     // Métodos
     // Constructor completo
@@ -37,6 +38,19 @@ public class ListaReproduccion implements Reproducible {
         return java.util.Collections.unmodifiableList(new ArrayList<>(canciones));
     }
 
+    public int getId() {
+        return id;
+    }
+
+    public void asignarId(int id) {
+        if (this.id != 0 || id <= 0) {
+            throw new IllegalStateException("ID de lista inválido");
+        }
+        this.id = id;
+    }
+
+
+
     // La calificacion no se guarda y calcula el promedio de las canciones de la lista.
     public double getCalificacion(){
         if (canciones.isEmpty()){
@@ -48,7 +62,6 @@ public class ListaReproduccion implements Reproducible {
         }
         return Math.round((suma / canciones.size()) * 10) / 10.0;
     }
-
 
     // Setters
     public void setNombre(String nombre){

@@ -14,6 +14,7 @@ public class Controller {
     private final GestorCompra compras;
     private final GestorCancion gestorCanciones;
     private final GestorCalificacion calificaciones;
+    private final GestorListaReproduccion gestorListas;
 
     public Controller(Aplicacion aplicacion) {
         this.aplicacion = aplicacion;
@@ -21,6 +22,7 @@ public class Controller {
         this.compras = new GestorCompra(new CompraDAO());
         this.gestorCanciones = new GestorCancion(new CancionDAO());
         this.calificaciones = new GestorCalificacion(new CalificacionDAO());
+        this.gestorListas = new GestorListaReproduccion(new ListaReproduccionDAO());
     }
 
     public Aplicacion getAplicacion() { return aplicacion; }
@@ -43,6 +45,7 @@ public class Controller {
             for (Usuario usuario : aplicacion.getUsuarios()) {
                 compras.cargarCompras(usuario);
                 vincularCompras(usuario);
+                gestorListas.cargarListas(usuario, aplicacion.getCanciones());
             }
         }
         catch (SQLException e) { throw error(e); }
@@ -63,6 +66,7 @@ public class Controller {
                         return existente;
                     }
                 }
+                gestorListas.cargarListas(recuperado, aplicacion.getCanciones());
                 aplicacion.registrarUsuario(recuperado);
             }
             return cuenta;
@@ -93,6 +97,30 @@ public class Controller {
     public void calificarCancion(Usuario usuario, Cancion cancion, double nota) {
         try {
             calificaciones.calificarCancion(usuario, cancion, nota);
+        } catch (SQLException e) {
+            throw error(e);
+        }
+    }
+
+    public ListaReproduccion crearListaReproduccion(Usuario usuario, String nombre) {
+        try {
+            return gestorListas.crearLista(usuario, nombre);
+        } catch (SQLException e) {
+            throw error(e);
+        }
+    }
+
+    public void agregarCancionALista(Usuario usuario, ListaReproduccion lista, Cancion cancion) {
+        try {
+            gestorListas.agregarCancion(usuario, lista, cancion);
+        } catch (SQLException e) {
+            throw error(e);
+        }
+    }
+
+    public void quitarCancionDeLista(Usuario usuario, ListaReproduccion lista, Cancion cancion) {
+        try {
+            gestorListas.quitarCancion(usuario, lista, cancion);
         } catch (SQLException e) {
             throw error(e);
         }
