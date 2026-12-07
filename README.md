@@ -49,8 +49,8 @@ La reproducción es **simulada en consola**: el proyecto no reproduce archivos d
 
 Se realizaron pruebas manuales de inicio de sesión, catálogo, compras, listas, cola de reproducción, búsqueda de listas (opción 14) y eliminación de una canción de una lista (opción 16). Estas pruebas no sustituyen una suite automatizada completa.
 
-- Diagrama editable y actualizado: `docs/uml/Diagrama_UML.drawio`.
-- Diagrama UML final en PDF vectorial: `docs/uml/Diagrama_UML_final.pdf`.
+- Diagrama editable y organizado en 7 pestañas: `docs/uml/Diagrama_UML.drawio`.
+- Diagrama UML final en PDF vectorial de 7 páginas: `docs/uml/Diagrama_UML_final.pdf`. Las primeras seis páginas separan áreas para facilitar la lectura; la séptima conserva el diagrama integral y todas sus relaciones y multiplicidades.
 - Los demás archivos PDF UML de la carpeta corresponden a avances anteriores.
 
 El proyecto es grupal. Antes de fusionar cambios adicionales, revisar el Pull Request correspondiente.
