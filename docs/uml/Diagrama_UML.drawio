@@ -69,24 +69,8 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="rel7" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="ui.Menu" target="bl.logic.Aplicacion">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="748" y="476.0" />
-              <mxPoint x="748" y="872.5" />
-              <mxPoint x="1572" y="872.5" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="rel8" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;dashed=1;endArrow=open;endFill=0;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="ui.Menu" target="bl.logic.ReproductorConsola">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="748" y="476.0" />
-              <mxPoint x="748" y="1269.0" />
-              <mxPoint x="1572" y="1269.0" />
-            </Array>
-          </mxGeometry>
-        </mxCell>
+        
+        
         <mxCell id="rel9" style="html=1;rounded=0;endArrow=none;strokeColor=#50637a;fontColor=#14273b;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="tl.Controller" target="bl.logic.GestorCuenta">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
