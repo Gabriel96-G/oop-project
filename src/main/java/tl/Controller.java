@@ -15,6 +15,7 @@ public class Controller {
     private final GestorCancion gestorCanciones;
     private final GestorCalificacion calificaciones;
     private final GestorListaReproduccion gestorListas;
+    private ReproductorConsola reproductor = new ReproductorConsola();
 
     public Controller(Aplicacion aplicacion) {
         this.aplicacion = aplicacion;
@@ -29,6 +30,74 @@ public class Controller {
 
     public java.util.List<Cancion> obtenerCatalogo() {
         return aplicacion.getCanciones();
+    }
+
+    public java.util.List<Usuario> obtenerUsuarios() {
+        return aplicacion.getUsuarios();
+    }
+
+    public java.util.List<Administrador> obtenerAdministradores() {
+        return aplicacion.getAdministradores();
+    }
+
+    public Cancion buscarCancionPorId(int id) {
+        return aplicacion.buscarCancionPorId(id);
+    }
+
+    public java.util.List<Cancion> buscarCancionesPorNombre(String texto) {
+        return aplicacion.buscarCancionesPorNombre(texto);
+    }
+
+    public java.util.List<Cancion> buscarCancionesPorGenero(String texto) {
+        return aplicacion.buscarCancionesPorGenero(texto);
+    }
+
+    public java.util.List<Cancion> buscarCancionesPorArtista(String texto) {
+        return aplicacion.buscarCancionesPorArtista(texto);
+    }
+
+    public java.util.List<Cancion> top3MejorCalificadas() {
+        return aplicacion.top3MejorCalificadas();
+    }
+
+    public java.util.List<Cancion> top3MasCompradas() {
+        return aplicacion.top3MasCompradas();
+    }
+
+    public java.util.List<Cancion> top3MasIncluidasEnListas() {
+        return aplicacion.top3MasIncluidasEnListas();
+    }
+
+    public java.util.List<ListaReproduccion> buscarListasPorNombre(Usuario usuario, String texto) {
+        return usuario.buscarListasPorNombre(texto);
+    }
+
+    public void reiniciarReproductor() {
+        reproductor = new ReproductorConsola();
+    }
+
+    public String reproducirMuestra(Cancion cancion) {
+        return reproductor.reproducirMuestra(cancion);
+    }
+
+    public void agregarACola(Usuario usuario, Cancion cancion) {
+        reproductor.agregarACola(usuario, cancion);
+    }
+
+    public String mostrarCola() {
+        return reproductor.mostrarCola();
+    }
+
+    public int cantidadPendientes() {
+        return reproductor.cantidadPendientes();
+    }
+
+    public String reproducirSiguiente() {
+        return reproductor.reproducirSiguiente();
+    }
+
+    public String detenerReproduccion() {
+        return reproductor.detener();
     }
 
     public void cargarCuentas() {
@@ -92,10 +161,7 @@ public class Controller {
                                     String artista, String compositor, LocalDate fechaLanzamiento,
                                     String album, String caratula, BigDecimal precio) {
 
-        if (!(cuenta instanceof Administrador) || cuenta.getId() <= 0) {
-            throw new IllegalStateException(
-                    "Solo un administrador registrado puede subir canciones.");
-        }
+        validarAdministrador(cuenta);
 
         try {
             Cancion cancion = gestorCanciones.registrarCancion(
@@ -175,6 +241,20 @@ public class Controller {
             vinculadas.add(referencia);
         }
         usuario.cargarCompras(vinculadas);
+    }
+
+    private void validarAdministrador(Cuenta cuenta) {
+        if (!(cuenta instanceof Administrador) || cuenta.getId() <= 0) {
+            throw new IllegalStateException(
+                    "Solo un administrador registrado puede subir canciones.");
+        }
+        for (Administrador administrador : aplicacion.getAdministradores()) {
+            if (administrador.getId() == cuenta.getId()) {
+                return;
+            }
+        }
+        throw new IllegalStateException(
+                "El administrador no existe en el sistema.");
     }
 
     private PersistenciaException error(SQLException e) {
