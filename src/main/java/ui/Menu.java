@@ -1,12 +1,10 @@
 package ui;
 
-import bl.logic.Aplicacion;
 import bl.entities.Cuenta;
 import bl.entities.Usuario;
 import bl.entities.ListaReproduccion;
 import bl.entities.Cancion;
 import bl.entities.Administrador;
-import bl.logic.ReproductorConsola;
 import tl.Controller;
 import java.util.Scanner;
 import java.math.BigDecimal;
@@ -20,7 +18,6 @@ public class Menu {
     private final Scanner scanner = new Scanner(System.in);
 
     // REFERENCIA A LA APLICACIÓN
-    private final Aplicacion aplicacion;
     private final Controller controlador;
 
     // CUENTA QUE TIENE LA SESIÓN ACTIVA
@@ -29,7 +26,6 @@ public class Menu {
     // CONSTRUCTOR
     public Menu(Controller controlador) {
         this.controlador = controlador;
-        this.aplicacion = controlador.getAplicacion();
     }
 
     // MÉTODO PARA INICIAR SESIÓN
@@ -89,7 +85,7 @@ public class Menu {
                 String nombreUsuario = scanner.nextLine().trim();
 
                 // EVITAR NOMBRES DE USUARIO REPETIDOS
-                for (Usuario usuario : aplicacion.getUsuarios()) {
+                for (Usuario usuario : controlador.obtenerUsuarios()) {
                     if (usuario.getNombreUsuario().equalsIgnoreCase(nombreUsuario)) {
                         throw new IllegalArgumentException(
                                 "El nombre de usuario ya está registrado.");
@@ -137,14 +133,14 @@ public class Menu {
             String nombreUsuario = scanner.nextLine().trim();
 
             // EVITAR NOMBRES DE USUARIO REPETIDOS
-            for (Cuenta cuenta : aplicacion.getUsuarios()) {
+            for (Cuenta cuenta : controlador.obtenerUsuarios()) {
                 if (cuenta.getNombreUsuario().equalsIgnoreCase(nombreUsuario)) {
                     throw new IllegalArgumentException(
                             "El nombre de usuario ya está registrado.");
                 }
             }
 
-            for (Cuenta cuenta : aplicacion.getAdministradores()) {
+            for (Cuenta cuenta : controlador.obtenerAdministradores()) {
                 if (cuenta.getNombreUsuario().equalsIgnoreCase(nombreUsuario)) {
                     throw new IllegalArgumentException(
                             "El nombre de usuario ya está registrado.");
@@ -248,7 +244,7 @@ public class Menu {
             return;
         }
 
-        ReproductorConsola reproductor = new ReproductorConsola();
+        controlador.reiniciarReproductor();
 
         String opcion;
 
@@ -283,7 +279,7 @@ public class Menu {
                     try {
                         int idCancion = Integer.parseInt(scanner.nextLine().trim());
 
-                        Cancion cancion = aplicacion.buscarCancionPorId(idCancion);
+                        Cancion cancion = controlador.buscarCancionPorId(idCancion);
 
                         controlador.comprarCancion(usuario, cancion.getId());
 
@@ -335,7 +331,7 @@ public class Menu {
                     try {
                         int idCancion = Integer.parseInt(scanner.nextLine().trim());
 
-                        Cancion cancion = aplicacion.buscarCancionPorId(idCancion);
+                        Cancion cancion = controlador.buscarCancionPorId(idCancion);
 
                         System.out.print("Ingrese la calificación (0.0 a 5.0): ");
                         double nota = Double.parseDouble(scanner.nextLine().trim());
@@ -415,7 +411,7 @@ public class Menu {
                         System.out.print("Ingrese el ID de la canción: ");
                         int idCancion = Integer.parseInt(scanner.nextLine().trim());
 
-                        Cancion cancion = aplicacion.buscarCancionPorId(idCancion);
+                        Cancion cancion = controlador.buscarCancionPorId(idCancion);
 
                         controlador.agregarCancionALista(usuario, listaSeleccionada, cancion);
 
@@ -442,10 +438,10 @@ public class Menu {
                                 scanner.nextLine().trim()
                         );
 
-                        Cancion cancion = aplicacion.buscarCancionPorId(idCancion);
+                        Cancion cancion = controlador.buscarCancionPorId(idCancion);
 
                         System.out.println(
-                                reproductor.reproducirMuestra(cancion)
+                                controlador.reproducirMuestra(cancion)
                         );
 
                     } catch (NumberFormatException e) {
@@ -469,14 +465,14 @@ public class Menu {
                                 scanner.nextLine().trim()
                         );
 
-                        Cancion cancion = aplicacion.buscarCancionPorId(idCancion);
+                        Cancion cancion = controlador.buscarCancionPorId(idCancion);
 
-                        reproductor.agregarACola(usuario, cancion);
+                        controlador.agregarACola(usuario, cancion);
 
                         System.out.println("Cancion agregada correctamente a la cola.");
                         System.out.println("Cancion: " + cancion.getNombre());
                         System.out.println("Canciones pendientes: "
-                                + reproductor.cantidadPendientes());
+                                + controlador.cantidadPendientes());
 
                     } catch (NumberFormatException e) {
                         System.out.println(
@@ -493,10 +489,10 @@ public class Menu {
                 case "10":
                     System.out.println("\n===== CONSULTAR COLA DE REPRODUCCIÓN =====");
 
-                    System.out.println(reproductor.mostrarCola());
+                    System.out.println(controlador.mostrarCola());
 
                     System.out.println("Canciones pendientes: "
-                            + reproductor.cantidadPendientes());
+                            + controlador.cantidadPendientes());
 
                     break;
 
@@ -505,11 +501,11 @@ public class Menu {
                     System.out.println("\n===== REPRODUCIR SIGUIENTE CANCIÓN =====");
 
                     System.out.println(
-                            reproductor.reproducirSiguiente()
+                            controlador.reproducirSiguiente()
                     );
 
                     System.out.println("Canciones pendientes: "
-                            + reproductor.cantidadPendientes());
+                            + controlador.cantidadPendientes());
 
                     break;
 
@@ -518,7 +514,7 @@ public class Menu {
                     System.out.println("\n===== DETENER REPRODUCCIÓN =====");
 
                     System.out.println(
-                            reproductor.detener()
+                            controlador.detenerReproduccion()
                     );
 
                     break;
@@ -533,7 +529,7 @@ public class Menu {
 
                     try {
                         List<ListaReproduccion> encontradas =
-                                usuario.buscarListasPorNombre(scanner.nextLine().trim());
+                                controlador.buscarListasPorNombre(usuario, scanner.nextLine().trim());
 
                         if (encontradas.isEmpty()) {
                             System.out.println("No se encontraron listas.");
@@ -585,7 +581,7 @@ public class Menu {
                         System.out.print("Ingrese el ID de la canción a quitar: ");
                         int idCancion = Integer.parseInt(scanner.nextLine().trim());
 
-                        Cancion cancion = aplicacion.buscarCancionPorId(idCancion);
+                        Cancion cancion = controlador.buscarCancionPorId(idCancion);
                         controlador.quitarCancionDeLista(usuario, listaSeleccionada, cancion);
 
                         System.out.println("La canción fue quitada de la lista.");
@@ -647,7 +643,7 @@ public class Menu {
 
                 case "1":
                     System.out.println("\n===== USUARIOS REGISTRADOS =====");
-                    aplicacion.getUsuarios().forEach(System.out::println);
+                    controlador.obtenerUsuarios().forEach(System.out::println);
                     break;
 
                 case "2":
@@ -739,13 +735,13 @@ public class Menu {
 
             switch (tipo) {
                 case "1":
-                    resultados = aplicacion.buscarCancionesPorNombre(texto);
+                    resultados = controlador.buscarCancionesPorNombre(texto);
                     break;
                 case "2":
-                    resultados = aplicacion.buscarCancionesPorGenero(texto);
+                    resultados = controlador.buscarCancionesPorGenero(texto);
                     break;
                 case "3":
-                    resultados = aplicacion.buscarCancionesPorArtista(texto);
+                    resultados = controlador.buscarCancionesPorArtista(texto);
                     break;
                 default:
                     System.out.println("Opción inválida.");
@@ -772,13 +768,13 @@ public class Menu {
         System.out.println("\n===== TOP 3 =====");
 
         System.out.println("\nCanciones mejor calificadas:");
-        imprimirTop(aplicacion.top3MejorCalificadas());
+        imprimirTop(controlador.top3MejorCalificadas());
 
         System.out.println("\nCanciones más compradas:");
-        imprimirTop(aplicacion.top3MasCompradas());
+        imprimirTop(controlador.top3MasCompradas());
 
         System.out.println("\nCanciones más incluidas en listas de reproducción:");
-        imprimirTop(aplicacion.top3MasIncluidasEnListas());
+        imprimirTop(controlador.top3MasIncluidasEnListas());
     }
 
     // MÉTODO AUXILIAR PARA IMPRIMIR UN TOP
