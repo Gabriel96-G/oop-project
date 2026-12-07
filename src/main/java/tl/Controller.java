@@ -27,6 +27,10 @@ public class Controller {
 
     public Aplicacion getAplicacion() { return aplicacion; }
 
+    public java.util.List<Cancion> obtenerCatalogo() {
+        return aplicacion.getCanciones();
+    }
+
     public void cargarCuentas() {
         try {
             aplicacion.getUsuarios().clear();
@@ -83,12 +87,24 @@ public class Controller {
         catch (SQLException e) { throw error(e); }
     }
 
-    public Cancion registrarCancion(String nombre, String genero, String artista, String compositor, LocalDate fechaLanzamiento, String album, String caratula, BigDecimal precio) {
+
+    public Cancion registrarCancion(Cuenta cuenta, String nombre, String genero,
+                                    String artista, String compositor, LocalDate fechaLanzamiento,
+                                    String album, String caratula, BigDecimal precio) {
+
+        if (!(cuenta instanceof Administrador) || cuenta.getId() <= 0) {
+            throw new IllegalStateException(
+                    "Solo un administrador registrado puede subir canciones.");
+        }
+
         try {
-            Cancion cancion = gestorCanciones.registrarCancion(nombre, genero, artista,
-                    compositor, fechaLanzamiento, album, caratula, precio);
+            Cancion cancion = gestorCanciones.registrarCancion(
+                    nombre, genero, artista, compositor,
+                    fechaLanzamiento, album, caratula, precio);
+
             aplicacion.registrarCancion(cancion);
             return cancion;
+
         } catch (SQLException e) {
             throw error(e);
         }

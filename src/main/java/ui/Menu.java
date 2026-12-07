@@ -260,7 +260,7 @@ public class Menu {
 
                 case "1":
                     System.out.println("\n===== CATÁLOGO DE CANCIONES =====");
-                    aplicacion.getCanciones().forEach(System.out::println);
+                    controlador.obtenerCatalogo().forEach(System.out::println);
                     break;
 
                 case "2":
@@ -652,7 +652,7 @@ public class Menu {
 
                 case "2":
                     System.out.println("\n===== CATÁLOGO DE CANCIONES =====");
-                    aplicacion.getCanciones().forEach(System.out::println);
+                    controlador.obtenerCatalogo().forEach(System.out::println);
                     break;
 
                 case "3":
@@ -712,7 +712,9 @@ public class Menu {
                 caratula = "caratula_predeterminada.png";
             }
 
-            Cancion cancion = controlador.registrarCancion(nombre, genero, artista, compositor, fecha, album, caratula, precio);
+
+            Cancion cancion = controlador.registrarCancion(cuentaActual, nombre, genero, artista, compositor, fecha, album, caratula, precio);
+
             System.out.println("Canción subida correctamente. ID: " + cancion.getId());
         } catch (RuntimeException e) {
             System.out.println("No se pudo subir la canción: " + e.getMessage());
@@ -833,7 +835,7 @@ public class Menu {
 
                 case "2":
                     System.out.println("\n===== CATÁLOGO DE CANCIONES =====");
-                    aplicacion.getCanciones().forEach(System.out::println);
+                    controlador.obtenerCatalogo().forEach(System.out::println);
                     break;
 
                 case "3":
